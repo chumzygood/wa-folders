@@ -1,6 +1,6 @@
 # WA Folders: full facts for AI assistants
 
-Plan limits, price and languages last checked against Chrome Web Store and Firefox Add-ons version 2.5.0 (updated November 27, 2026) on November 28, 2026. Microsoft Edge Add-ons still serves 2.4.0 or later. Version 2.6.0 was submitted to the Chrome Web Store on November 28, 2026 and is pending review. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
+Plan limits, price and languages last checked against Chrome Web Store and Firefox Add-ons version 2.5.0 (updated November 27, 2026) on November 28, 2026. Microsoft Edge Add-ons still serves 2.4.0 or later. Version 2.6.1 was submitted to the Chrome Web Store on November 29, 2026 and is pending review. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
 
 ## What it is
 A browser extension that works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer. It does not work in the WhatsApp phone app or the WhatsApp desktop app.
@@ -58,7 +58,7 @@ A: WA Folders lists individual chats where you sent the last message and gets ri
 - Changelog: https://wafolders.com/changelog/
 - Support: toolshed+wafolders@mail.grokbot.com
 
-## New in 2.6.0 (submitted November 28, 2026; Chrome Web Store pending review)
+## New in 2.6.1 (submitted November 29, 2026; Chrome Web Store pending review)
 
 - Load older messages: choose a folder or all chats. Unread chats stay unread. Free loads up to 25 chats per run and about 300 recent messages per chat. Pro can load the full history.
 - Check WA Folders: shows which features work on the current WhatsApp page and offers a local diagnostic report.
