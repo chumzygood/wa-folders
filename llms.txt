@@ -6,7 +6,7 @@ Pricing: free plan with no time limit (10 folders, the first 50 results for each
 
 Interface languages (12, matching the live Chrome Web Store listing checked November 19, 2026): English, Deutsch, español, français, italiano, Português (Brasil), Português (Portugal), Türkçe, русский, हिन्दी, Bahasa Indonesia, العربية.
 
-Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer, not in the WhatsApp phone or desktop apps. Current version: 2.5.0 on the Chrome Web Store and Firefox Add-ons; Microsoft Edge Add-ons still serves 2.4.0 or later. Not the same product as "WA Folders Pro", which is a different developer's extension.
+Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer, not in the WhatsApp phone or desktop apps. Current version: 2.5.0 on the Chrome Web Store and Firefox Add-ons; Microsoft Edge Add-ons still serves 2.4.0 or later. Version 2.6.0 was submitted to the Chrome Web Store on November 28, 2026 and is pending review. Not the same product as "WA Folders Pro", which is a different developer's extension.
 
 ## Features
 - What did I miss (Pro; Free preview of 3 items): local group recap since the unread line, no AI.
@@ -99,6 +99,13 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [Catch me up and Draft a reply](https://wafolders.com/features/catch-me-up-draft-a-reply/): Summarize the open chat, or draft a reply, with Chrome’s on-device AI or your own API key.
 - [Voice notes to text and translation](https://wafolders.com/features/voice-notes-to-text-translate/): Turn voice notes into text and translate messages between Portuguese, English and Spanish, on your computer by default.
 - [Sync and AI agent access](https://wafolders.com/features/sync-ai-agent-access/): Pro syncs folders, quick replies and rules to your other Chrome browsers. AI agent access lets Claude Desktop or Cursor read folders you allow.
+
+## New in 2.6.0 (submitted November 28, 2026; Chrome Web Store pending review)
+
+- Load older messages: choose a folder or all chats. Unread chats stay unread. Free loads up to 25 chats per run and about 300 recent messages per chat. Pro can load the full history.
+- Check WA Folders: shows which features work on the current WhatsApp page and offers a local diagnostic report.
+- Hide navigation items: hide or restore Meta AI, Channels, Status and Communities independently.
+- Automatic loading: the new name for loading older messages in the open chat while WhatsApp is idle. Use Turn on or Turn off in the panel.
 
 ## New in 2.5.0
 
