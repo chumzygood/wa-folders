@@ -8,7 +8,6 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import unicodedata
 from datetime import date
 from html import escape
 from pathlib import Path
@@ -38,6 +37,7 @@ def brand(home):
 
 def chrome_button(original, pt):
     button = node(str(original)) if original else node(link(STORE, ""))
+    button.attrs.pop("id", None)
     button["class"] = "action"
     button["data-goatcounter-click"] = button.get("data-goatcounter-click", "install")
     button.string = "Instalar no Chrome" if pt else "Add to Chrome"
@@ -216,9 +216,43 @@ def article(soup,path,pt,updated,root):
         parent.append(node(f'<aside class="endbox"><h2>{"Organize suas conversas no computador" if pt else "Organize your chats on WhatsApp Web"}</h2><p>{"Veja como criar uma pasta, adicionar uma conversa e voltar à lista completa." if pt else "Try a folder with one chat. Switch between its tab and your full inbox as you work."}</p>{link("/pt-br/blog/primeiro-minuto-com-o-wa-folders/" if pt else "/guides/whatsapp-web-folders-first-minute/","Veja o primeiro minuto" if pt else "See the first-minute walkthrough")}</aside>'))
 
 
+HUBS = {
+    "/guides/": ("WhatsApp Web guides for folders, search and export",
+        "Use these WhatsApp Web guides to create folders, find old messages by date, export a chat and track a reply. Each guide shows the steps on a computer.",
+        "WhatsApp Web guides", "Use these WhatsApp Web guides when you need to sort conversations, find a message by date or check what a chat export contains.",
+        [("/guides/make-folders-in-whatsapp-web/", "Make your first folder"), ("/guides/search-whatsapp-web-messages/", "Find old messages"), ("/guides/export-whatsapp-web-chat/", "Save a chat export")]),
+    "/blog/": ("WhatsApp Web help for archives, search and chat history",
+        "Find WhatsApp Web help for missing archived chats, message history, loading problems and account settings. Browse answers by the task you need to do.",
+        "WhatsApp Web help", "Find WhatsApp Web help by task. Start with a missing conversation, a computer that will not load chats, or a new group member who needs the earlier discussion.",
+        [("/blog/whatsapp-archived-chats-find-unarchive/", "Find archived chats"), ("/blog/send-message-history-whatsapp-group/", "Share group history"), ("/blog/whatsapp-web-stuck-loading-chats/", "Fix a stuck loading screen")]),
+    "/pt-br/blog/": ("Guias do WhatsApp Web em português | WA Folders",
+        "Consulte guias do WhatsApp Web para desarquivar conversas, mudar a duração de mensagens temporárias, organizar contatos em pastas e resolver falhas de rede.",
+        "Guias do WhatsApp Web em português", "Use os guias do WhatsApp Web para achar uma conversa arquivada, conferir quem espera resposta ou resolver um problema no computador.",
+        [("/pt-br/blog/como-desarquivar-conversa-whatsapp-web/", "Desarquivar uma conversa"), ("/pt-br/blog/mensagens-temporarias-whatsapp-web/", "Desativar mensagens temporárias"), ("/pt-br/blog/whatsapp-web-nao-carrega/", "Resolver falhas ao carregar")]),
+}
+
+
+def hub_intro(soup,path):
+    title,desc,heading,intro,picks=HUBS[path]
+    soup.title.string=title
+    for t in soup.select('meta[property="og:title"],meta[name="twitter:title"]'):t["content"]=title
+    for t in soup.select('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]'):t["content"]=desc
+    soup.h1.string=heading
+    lead=soup.main.select_one(".lead")
+    feed=lead.select_one('a[href*="feed"]') if lead else None
+    new=node('<p class="lead">'+intro+'</p>')
+    if feed:
+        new.append(" ");new.append(feed.extract())
+    if lead:lead.replace_with(new)
+    else:soup.h1.insert_after(new)
+    group_title="Por onde começar" if path.startswith("/pt-br/") else "Start here"
+    new.insert_after(node('<aside class="hub-picks">'+group(group_title,picks)+'</aside>'))
+
+
 def hub(soup,pt,path):
     listing=soup.main.select_one(".postlist")
     if not listing:return
+    hub_intro(soup,path)
     groups={}
     for row in list(listing.select(":scope > li")):
         a=row.find("a",href=True)
@@ -239,7 +273,6 @@ def hub(soup,pt,path):
 def render_page(raw,path,root,updated="2026-11-30"):
     if CSS in raw or path.startswith("/google") or path=="/agent.html":
         return raw
-    soup=BeautifulSoup(raw,"html.parser")
     pt=path.startswith("/pt-br/")
     # Exact snippet and byte-sensitive checkout controls survive HTML normalization.
     frozen={}
@@ -263,6 +296,8 @@ def render_page(raw,path,root,updated="2026-11-30"):
         soup.body.insert(0,main)
     for style in soup.find_all("style"): style.decompose()
     soup.head.append(soup.new_tag("link",rel="stylesheet",href=CSS))
+    theme=soup.select_one('meta[name="theme-color"]')
+    if theme:theme["content"]="#fbfcf9"
     if not soup.select_one('meta[name="viewport"]'):
         soup.head.append(soup.new_tag("meta",attrs={"name":"viewport","content":"width=device-width,initial-scale=1"}))
     navigation(soup,path,pt,original)
