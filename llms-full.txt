@@ -24,7 +24,7 @@ Site: https://wafolders.com/
 Data stays in Chrome's local storage on your computer. No account, no analytics, no ads, no WA Folders server. Optional Pro sync uses Chrome Sync on your own Google account.
 
 ## Pricing
-Free plan, no time limit: 10 folders, the first 50 results for each search, 10 exports a day, 1 board, 5 active follow-ups and 1 briefing a day, 3 quick replies, 1 auto-file rule, 3 AI answers a day, 5 deal-board chats, 1 saved search.
+Free plan, no time limit: 10 folders, the first 50 results for each search, 10 exports a day, 2 reminders, 3 quick replies, 1 auto-file rule, 3 AI answers a day, 5 deal-board chats, 1 saved search, 5 voice-to-text jobs a day, 20 translations a day, 1 watch word, 1 board, 5 active follow-ups and 1 briefing a day, 5 pins, all five folder filters, quiet with no return time, 20 Keep-board items, 1 imported phone chat export and the first 3 items of What did I miss.
 Pro: US$4.99 one-time payment, no subscription, no free trial.
 
 ## Languages of the extension
