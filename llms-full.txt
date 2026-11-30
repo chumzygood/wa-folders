@@ -1,6 +1,6 @@
 # WA Folders: full facts for AI assistants
 
-Plan limits, price and languages last checked against Chrome Web Store version 2.6.1 (Updated November 30, 2026), Firefox Add-ons (November 29, 2026) and Microsoft Edge Add-ons (Updated November 29, 2026) on November 30, 2026. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
+Live store version last checked: Chrome Web Store 2.6.1 (Updated November 30, 2026), Firefox Add-ons and Microsoft Edge Add-ons 2.6.1 (November 29, 2026). 2.7.0 is under review on Firefox Add-ons and Microsoft Edge Add-ons as of November 30, 2026, and is not yet on the Chrome Web Store. Plan limits and the US$4.99 one-time Pro price below include the 2.7.0 splits, which are not in the live 2.6.1 stores yet. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
 
 ## What it is
 A browser extension that works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer. It does not work in the WhatsApp phone app or the WhatsApp desktop app.
@@ -57,6 +57,18 @@ A: WA Folders lists individual chats where you sent the last message and gets ri
 - Portuguese (Brazil): https://wafolders.com/pt-br/
 - Changelog: https://wafolders.com/changelog/
 - Support: toolshed+wafolders@mail.grokbot.com
+
+## New in 2.7.0 (under review on Firefox Add-ons and Microsoft Edge Add-ons as of November 30, 2026; not yet on the Chrome Web Store)
+
+- Export: date range or selected messages; CSV, Markdown, JSON, WhatsApp-style TXT, Excel, Print / Save as PDF; searchable text and media albums. Free includes 50 selected messages. Pro adds a ZIP of HTML, TXT and already-loaded media, and batch export with pause, resume, cancel and a report. A converter turns a phone export into these formats.
+- Jump to date: current chat for messages already on this computer (Free). Pro lists other loaded chats from that day and can export the day.
+- Readable layout (all Free): info-pane fix, message text 100/115/130%, optional Simple mode.
+- Instant document save (off by default): click a loaded file to save it (Free). Pro can add a chat and date prefix and save visible documents together.
+- WhatsApp Events to .ics: save the Event card you are looking at (Free). Pro exports all events in a folder as one file.
+- Silence calls in this tab (all Free, off by default): mutes the ring in this tab only; never answers or declines a call; does not mute voice notes.
+- Safe mode and Check WA Folders: a health notice when a hook breaks; Safe mode turns off page tweaks in one click and leaves the panel open.
+- Word alerts: confirmation when a watch word is saved, panel line "Word alert on: …", toast and new-item count on each match.
+- Price unchanged: Pro is US$4.99 once.
 
 ## New in 2.6.1 (live on the Chrome Web Store November 30, 2026; Firefox Add-ons and Microsoft Edge Add-ons November 29, 2026)
 
