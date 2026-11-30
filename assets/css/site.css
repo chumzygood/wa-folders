@@ -59,13 +59,13 @@ blockquote p:last-child,.callout p:last-child{margin-bottom:0}
 .mast .lead{max-width:42ch;font-size:clamp(1.05rem,1.5vw,1.18rem)}
 .mast .actions{margin:1.6rem 0 .8rem}
 .also-stores{font-size:.81rem;color:var(--muted)}
-.product-view{position:relative;margin:0;padding:clamp(1.4rem,3vw,2.7rem);overflow:hidden;background-color:var(--deep);background-image:radial-gradient(#b1edd335 1px,transparent 1px),radial-gradient(ellipse at 100% 0,#287e67,transparent 74%);background-size:14px 14px,100% 100%;border-radius:22px;box-shadow:var(--shadow)}
+.product-view{position:relative;margin:0;padding:clamp(1.4rem,3vw,2.7rem);overflow:hidden;background-color:var(--deep);background-image:radial-gradient(#b1edd31a 1px,transparent 1px),radial-gradient(ellipse at 100% 0,#1e6755,transparent 74%);background-size:14px 14px,100% 100%;border-radius:22px;box-shadow:var(--shadow)}
 .product-window{background:white;border:1px solid #ffffffad;border-radius:11px;overflow:hidden;box-shadow:0 12px 30px #00271f55}
 .window-bar{display:flex;align-items:center;gap:5px;height:31px;background:#edf3ef;border-bottom:1px solid var(--line);padding:0 .8rem}
 .window-bar i{width:7px;height:7px;border-radius:50%;background:#99aaa1}
 .window-bar span{font-size:.66rem;color:#455e55;letter-spacing:.035em;margin-left:.45rem}
 .product-window img{width:100%;display:block}
-.product-view figcaption{color:#d6f2e8;font-size:.72rem;margin:1rem 0 0;letter-spacing:.02em}
+.product-view figcaption{color:#fff;font-size:.72rem;margin:1rem 0 0;letter-spacing:.02em}
 .assurances{border-block:1px solid var(--line);background:#f0f5ef}
 .assurances ul{margin-block:0;padding:1.05rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .assurances li{display:flex;gap:.6rem;align-items:center;color:#38564a;font-size:.92rem;margin:0;font-weight:580}
