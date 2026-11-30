@@ -307,8 +307,16 @@ def render_page(raw,path,root,updated="2026-11-30"):
     if theme:theme["content"]="#fbfcf9"
     if not soup.select_one('meta[name="viewport"]'):
         soup.head.append(soup.new_tag("meta",attrs={"name":"viewport","content":"width=device-width,initial-scale=1"}))
+    switch=soup.select_one("header #other")
+    previous_switch=dict(switch.attrs) if switch else {}
     navigation(soup,path,pt,original)
     footer(soup,pt)
+    if previous_switch:
+        destination=urljoin(BASE+path,previous_switch["href"])
+        for anchor in soup.select(".footer-brand a[href]"):
+            if urljoin(BASE+path,anchor["href"])==destination:
+                anchor.attrs.update(previous_switch)
+                break
     classes=["home" if path in ("/","/pt-br/") else "inner"]
     if path=="/privacy.html" and soup.body.find("nav",recursive=False):soup.body.find("nav",recursive=False).decompose()
     if path in ("/features/","/pt-br/recursos/"): classes.append("catalog")
@@ -364,7 +372,11 @@ def decorate_post(raw, previous, path, site, meta):
             soup.head.extend(node(str(a)) for a in alts)
     stamp=soup.new_tag("meta",attrs={"name":"wa-source-revision","content":source_hash(meta)})
     soup.head.append(stamp)
-    return render_page(str(soup),path,site,meta.get("updated",meta["date"]))
+    rendered=render_page(str(soup),path,site,meta.get("updated",meta["date"]))
+    analytics=r'<script\b(?=[^>]*data-goatcounter=)[^>]*>\s*</script>'
+    original=re.search(analytics,raw)
+    if original:rendered=re.sub(analytics,lambda _:original[0],rendered)
+    return rendered
 
 
 def published_metadata(site, rendered):

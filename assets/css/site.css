@@ -184,3 +184,11 @@ table{border-collapse:collapse;width:100%;font-size:.94rem;line-height:1.55;text
 .closing input{color:var(--ink)}.closing .signup button{background:#d3eedc;color:#123d32}
 .footer-brand a[hreflang]{padding-right:.35rem}
 @media(max-width:740px){.feature-intro{grid-template-columns:1fr}.feature-intro .product-view{justify-self:start;max-width:100%;width:100%}.feature-intro img{max-height:210px;object-fit:cover;object-position:top}}
+.sitebar .action,.btn,.section-link,.skip-link,button,summary{min-width:44px;min-height:44px}
+main :where(p,li,figcaption,td,th)>a:not(.btn),main .byline a,.site-footer a{min-width:44px;min-height:44px;display:inline-block;align-content:center;max-width:100%}
+.site-footer .wordmark{display:inline-flex}.home .actions .action{min-height:48px}
+.inner .crumbs,.inner .crumb{color:var(--muted)}
+.product-view .window-bar i:first-child{background:#0b9279}
+.task-examples{padding-left:1.4rem}.task-examples>li{padding:.35rem 0 1.2rem;border-bottom:1px solid var(--line)}
+.task-examples>li::marker{color:var(--pine);font-weight:700}
+.task-examples figure{max-width:38rem}.task-examples img{display:block}
