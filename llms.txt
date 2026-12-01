@@ -6,7 +6,7 @@ Pricing: free plan with no time limit (10 folders, the first 50 results for each
 
 Interface languages (12, matching the live Chrome Web Store listing checked November 19, 2026): English, Deutsch, español, français, italiano, Português (Brasil), Português (Portugal), Türkçe, русский, हिन्दी, Bahasa Indonesia, العربية.
 
-Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer, not in the WhatsApp phone or desktop apps. Current live version: 2.7.0 on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons (all updated November 30, 2026). Not the same product as "WA Folders Pro", which is a different developer's extension.
+Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer, not in the WhatsApp phone or desktop apps. Current live version: 2.7.0 on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons (Chrome Web Store updated December 1, 2026; Firefox Add-ons and Microsoft Edge Add-ons updated November 30, 2026). Not the same product as "WA Folders Pro", which is a different developer's extension.
 
 ## Features
 - What did I miss (Pro; Free preview of 3 items): local group recap since the unread line, no AI.
@@ -100,7 +100,7 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [Voice notes to text and translation](https://wafolders.com/features/voice-notes-to-text-translate/): Turn voice notes into text and translate messages between Portuguese, English and Spanish, on your computer by default.
 - [Sync and AI agent access](https://wafolders.com/features/sync-ai-agent-access/): Pro syncs folders, quick replies and rules to your other Chrome browsers. AI agent access lets Claude Desktop or Cursor read folders you allow.
 
-## New in 2.7.0 (live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, November 30, 2026)
+## New in 2.7.0 (live on the Chrome Web Store, December 1, 2026; Firefox Add-ons and Microsoft Edge Add-ons, November 30, 2026)
 
 - Export: date range or selected messages; CSV, Markdown, JSON, WhatsApp-style TXT, Excel, Print / Save as PDF; searchable text and media albums. Free includes 50 selected messages. Pro adds a ZIP of HTML, TXT and already-loaded media, and batch export with pause, resume, cancel and a report. A converter turns a phone export into these formats.
 - Jump to date: current chat for messages already on this computer (Free). Pro lists other loaded chats from that day and can export the day.

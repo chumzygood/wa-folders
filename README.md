@@ -6,7 +6,7 @@ Chrome extension for [WhatsApp Web](https://web.whatsapp.com): folder tabs, loca
 
 **Site:** [https://wafolders.com/](https://wafolders.com/) · [Português (Brasil)](https://wafolders.com/pt-br/) · [vs WhatsApp Lists](https://wafolders.com/compare/)
 
-Current store version: **2.7.0** (Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, November 30, 2026). Made by Chanoch Kamelhar (`toolshed+wafolders@mail.grokbot.com`). Not affiliated with WhatsApp or Meta.
+Current store version: **2.7.0** (Chrome Web Store, December 1, 2026; Firefox Add-ons and Microsoft Edge Add-ons, November 30, 2026). Made by Chanoch Kamelhar (`toolshed+wafolders@mail.grokbot.com`). Not affiliated with WhatsApp or Meta.
 
 ## What it does
 
