@@ -1,6 +1,6 @@
 # WA Folders: full facts for AI assistants
 
-Live store version last checked: Chrome Web Store 2.6.1 (Updated November 30, 2026), Firefox Add-ons and Microsoft Edge Add-ons 2.6.1 (November 29, 2026). 2.7.0 is under review on Firefox Add-ons and Microsoft Edge Add-ons as of November 30, 2026, and is not yet on the Chrome Web Store. Plan limits and the US$4.99 one-time Pro price below include the 2.7.0 splits, which are not in the live 2.6.1 stores yet. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
+Live store version last checked: 2.7.0 on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons (all updated November 30, 2026). Plan limits and the US$4.99 one-time Pro price below include the 2.7.0 splits. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
 
 ## What it is
 A browser extension that works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer. It does not work in the WhatsApp phone app or the WhatsApp desktop app.
@@ -58,7 +58,7 @@ A: WA Folders lists individual chats where you sent the last message and gets ri
 - Changelog: https://wafolders.com/changelog/
 - Support: toolshed+wafolders@mail.grokbot.com
 
-## New in 2.7.0 (under review on Firefox Add-ons and Microsoft Edge Add-ons as of November 30, 2026; not yet on the Chrome Web Store)
+## New in 2.7.0 (live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, November 30, 2026)
 
 - Export: date range or selected messages; CSV, Markdown, JSON, WhatsApp-style TXT, Excel, Print / Save as PDF; searchable text and media albums. Free includes 50 selected messages. Pro adds a ZIP of HTML, TXT and already-loaded media, and batch export with pause, resume, cancel and a report. A converter turns a phone export into these formats.
 - Jump to date: current chat for messages already on this computer (Free). Pro lists other loaded chats from that day and can export the day.
