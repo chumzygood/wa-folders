@@ -1,6 +1,6 @@
 # WA Folders: full facts for AI assistants
 
-Live store version last checked: 2.7.1 is live on the Chrome Web Store and Firefox Add-ons (updated December 2, 2026). Microsoft Edge Add-ons still has 2.7.0, with 2.7.1 in review. Plan limits and the US$4.99 one-time Pro price below include the 2.7.0 splits. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
+Live store version last checked: 2.7.1 is live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons (updated December 2, 2026). Plan limits and the US$4.99 one-time Pro price below include the 2.7.0 splits. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
 
 ## What it is
 A browser extension that works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer. It does not work in the WhatsApp phone app or the WhatsApp desktop app.
@@ -58,7 +58,7 @@ A: WA Folders lists individual chats where you sent the last message and gets ri
 - Changelog: https://wafolders.com/changelog/
 - Support: toolshed+wafolders@mail.grokbot.com
 
-## New in 2.7.1 (live on the Chrome Web Store and Firefox Add-ons, December 2, 2026; Microsoft Edge Add-ons still has 2.7.0, with 2.7.1 in review)
+## New in 2.7.1 (live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, December 2, 2026)
 
 Patch release. Faster startup and panel updates, with fixes for history recovery, folder sync, privacy controls and chat tools. Feature set, free-plan limits and the US$4.99 one-time Pro price are unchanged.
 

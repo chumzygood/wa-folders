@@ -6,7 +6,7 @@ Pricing: free plan with no time limit (10 folders, the first 50 results for each
 
 Interface languages (12, matching the live Chrome Web Store listing checked November 19, 2026): English, Deutsch, español, français, italiano, Português (Brasil), Português (Portugal), Türkçe, русский, हिन्दी, Bahasa Indonesia, العربية.
 
-Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer, not in the WhatsApp phone or desktop apps. Current live version: 2.7.1 is live on the Chrome Web Store and Firefox Add-ons (updated December 2, 2026). Microsoft Edge Add-ons still has 2.7.0, with 2.7.1 in review. Not the same product as "WA Folders Pro", which is a different developer's extension.
+Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer, not in the WhatsApp phone or desktop apps. Current live version: 2.7.1 is live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons (updated December 2, 2026). Not the same product as "WA Folders Pro", which is a different developer's extension.
 
 ## Features
 - What did I miss (Pro; Free preview of 3 items): local group recap since the unread line, no AI.
@@ -101,7 +101,7 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [Voice notes to text and translation](https://wafolders.com/features/voice-notes-to-text-translate/): Turn voice notes into text and translate messages between Portuguese, English and Spanish, on your computer by default.
 - [Sync and AI agent access](https://wafolders.com/features/sync-ai-agent-access/): Pro syncs folders, quick replies and rules to your other Chrome browsers. AI agent access lets Claude Desktop or Cursor read folders you allow.
 
-## New in 2.7.1 (live on the Chrome Web Store and Firefox Add-ons, December 2, 2026; Microsoft Edge Add-ons still has 2.7.0, with 2.7.1 in review)
+## New in 2.7.1 (live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, December 2, 2026)
 
 Patch release. Faster startup and panel updates, with fixes for history recovery, folder sync, privacy controls and chat tools. Feature set, free-plan limits and the US$4.99 one-time Pro price are unchanged.
 
