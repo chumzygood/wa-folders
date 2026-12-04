@@ -6,7 +6,7 @@ Chrome extension for [WhatsApp Web](https://web.whatsapp.com): folder tabs, loca
 
 **Site:** [https://wafolders.com/](https://wafolders.com/) · [Português (Brasil)](https://wafolders.com/pt-br/) · [vs WhatsApp Lists](https://wafolders.com/compare/)
 
-Current store version: **2.7.1** (Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, December 2, 2026). Made by Chanoch Kamelhar (`toolshed+wafolders@mail.grokbot.com`). Not affiliated with WhatsApp or Meta.
+Current store version: **2.9.0** (Chrome Web Store, December 4, 2026; Firefox Add-ons and Microsoft Edge Add-ons, December 3, 2026). Made by Chanoch Kamelhar (`toolshed+wafolders@mail.grokbot.com`). Not affiliated with WhatsApp or Meta.
 
 ## What it does
 
@@ -14,8 +14,9 @@ Current store version: **2.7.1** (Chrome Web Store, Firefox Add-ons and Microsof
 - **Needs reply / Questions for me / Waiting on them** lists, plus reminders that clear themselves when the other person answers
 - **Search** chat names, your notes, and messages WA Folders has seen; filter by folder, notes or links
 - **Export** the open chat to HTML, CSV, Markdown or JSON
-- **Voice notes to text** and **translate** (Portuguese, English, Spanish) — on your computer by default
+- **Voice notes to text** and **translate** (12 WA Folders languages since 2.8.0) — on your computer by default
 - **Privacy blur**, quick replies that fill the message box without sending, optional Catch me up / Draft a reply
+- **New in 2.9.0 and 2.8.0:** chat-list badges and drag to file, Calm / Daily / Full Desk modes, Focus split-screen sidebar, more privacy blur controls and Stealth Focus, permanent in-chat message pins, a suspicious-attachment shield, `/` quick replies with blanks, new chat with an unsaved number, an unread count on the toolbar icon. Full list: https://wafolders.com/changelog/
 
 Works only on WhatsApp Web in Chrome on a computer. It does not work in the WhatsApp phone app.
 

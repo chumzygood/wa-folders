@@ -6,7 +6,7 @@ Pricing: free plan with no time limit (10 folders, the first 50 results for each
 
 Interface languages (12, matching the live Chrome Web Store listing checked November 19, 2026): English, Deutsch, español, français, italiano, Português (Brasil), Português (Portugal), Türkçe, русский, हिन्दी, Bahasa Indonesia, العربية.
 
-Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer, not in the WhatsApp phone or desktop apps. Current live version: 2.7.1 is live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons (updated December 2, 2026). Not the same product as "WA Folders Pro", which is a different developer's extension.
+Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer, not in the WhatsApp phone or desktop apps. Current live version (checked December 4, 2026): 2.9.0 is live on the Chrome Web Store (updated December 4, 2026), Firefox Add-ons and Microsoft Edge Add-ons (both updated December 3, 2026). Not the same product as "WA Folders Pro", which is a different developer's extension.
 
 ## Features
 - What did I miss (Pro; Free preview of 3 items): local group recap since the unread line, no AI.
@@ -33,7 +33,7 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [WA Folders vs WA Folders Pro (by boulify)](https://wafolders.com/wa-folders-vs-wa-folders-pro/): two different extensions, listings checked 24 November 2026
 - [WA Folders vs Cooby](https://wafolders.com/wa-folders-vs-cooby/): one-to-one comparison, listings checked 24 November 2026
 - [Privacy policy](https://wafolders.com/privacy.html)
-- [Changelog](https://wafolders.com/changelog/): every release from 1.2.3 through live 2.7.1
+- [Changelog](https://wafolders.com/changelog/): every release from 1.2.3 through live 2.9.0
 - [Pro](https://wafolders.com/pro/): what Pro adds, the one-time $4.99 price, how to activate a license key
 - [WhatsApp Business Reply Templates Pack, Vol. 1](https://wafolders.com/templates/whatsapp-business-reply-templates-pack-01/): a separate US$4.99 one-time download from Toolshed, 44 editable quick-reply messages for small businesses as a Markdown guide and a CSV file; not part of the WA Folders extension, not affiliated with WhatsApp or Meta
 
@@ -98,8 +98,27 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [Backup, restore and daily backup](https://wafolders.com/features/backup-daily-backup/): Download a backup of your folders, notes and reminders, and restore it later. Pro saves a daily HTML or CSV backup of chosen folders.
 - [Auto-file rules](https://wafolders.com/features/auto-file-rules/): Rules that put chats into a folder for you, based on the chat name.
 - [Catch me up and Draft a reply](https://wafolders.com/features/catch-me-up-draft-a-reply/): Summarize the open chat, or draft a reply, with Chrome’s on-device AI or your own API key.
-- [Voice notes to text and translation](https://wafolders.com/features/voice-notes-to-text-translate/): Turn voice notes into text and translate messages between Portuguese, English and Spanish, on your computer by default.
+- [Voice notes to text and translation](https://wafolders.com/features/voice-notes-to-text-translate/): Turn voice notes into text and translate messages in the 12 WA Folders languages, on your computer by default.
 - [Sync and AI agent access](https://wafolders.com/features/sync-ai-agent-access/): Pro syncs folders, quick replies and rules to your other Chrome browsers. AI agent access lets Claude Desktop or Cursor read folders you allow.
+
+## New in 2.9.0 (live on the Chrome Web Store, December 4, 2026; Firefox Add-ons and Microsoft Edge Add-ons, December 3, 2026)
+
+- Chat-list badges, drag to file and folder order: Small colour-coded folder and deal-stage pills show on WhatsApp’s chat rows. Drag a chat row onto a folder tab to file it. Move a folder up or down from its ⋯ menu. Deal-stage pills follow your existing deal allowance. (Free)
+- Calm, Daily and Full Desk modes, plus a Compact Quick Dock: Choose a cleaner panel layout from Get started, Settings or Ctrl+K. Existing installs keep their full layout. Compact mode adds one-click Privacy blur and Ctrl+K buttons beside Export, and Hide navigation items gets a one-click Hide all or Show all. (Free)
+- Focus split-screen sidebar and Smooth scroll: Collapse WhatsApp’s left chat list (Alt+Shift+S, Ctrl+K, Settings or Readable layout) so the open chat fills a half-width window. A floating Show chats button brings the list back. Smooth scroll hides the wallpaper doodles, and optional switches declutter Archived and Locked chats. (Free)
+- More privacy blur controls and Stealth Focus: Separate switches for photos and videos in chat and for the message box you type in. Choose Light, Medium or Heavy blur strength. A Hover to peek toggle lets you lock the blur solid during screen recordings. Stealth Focus blurs your chats while keeping your typing and / quick replies clear. Alt+Shift+U still toggles all blur. (Free)
+- Permanent in-chat message pins: Pin an important saved Keep message to the top of any chat, with no 30-day expiry. Pins use your existing Keep board allowance (Free: 20 items; Pro: unlimited). If an older message is not loaded, the pin shows a snippet with a Copy button. (Free; Pro adds more)
+- Suspicious-attachment shield: A local filename check flags risky .zip, .vbs, .exe, .lnk and .iso files and spoofed double extensions before Instant document save. It runs on your computer. (Free)
+- Price unchanged: Pro is US$4.99 once. Free-plan limits unchanged.
+
+## New in 2.8.0 (live on Firefox Add-ons and Microsoft Edge Add-ons, December 3, 2026; not published separately on the Chrome Web Store, so Chrome gets it in 2.9.0)
+
+- Separate privacy blur controls and idle auto-blur: Blur chat names, profile photos, chat-list previews and the messages in the open chat separately. Optionally turn blur on by itself after 1, 5 or 15 minutes idle in the tab. (Free)
+- / quick replies with fill-in blanks: Type / at the start of an empty message box to search and insert a saved quick reply. Replies with blanks like {order} or {date} open a small form first. Nothing is ever sent for you. The existing quick-reply allowance applies (Free: 3; Pro: unlimited). (Free; Pro adds more)
+- New chat with a number you haven’t saved: Start a WhatsApp chat with any 7 to 15 digit number (with country code) from the Tools menu or Ctrl+K. It opens the chat in the current tab and does not fill in or send a message. (Free)
+- Unread count on the toolbar icon: Shows your live WhatsApp Web unread count on the extension icon while WhatsApp Web is open. Due reminders show in red instead. Turn it off in Settings. (Free)
+- Voice-to-text and translation in all 12 languages: Voice-to-text and translation now cover all 12 WA Folders languages. The daily Free limits are unchanged (5 voice-to-text jobs and 20 translations; Pro: unlimited). On Firefox they use your own API key. (Free; Pro adds more)
+- Price unchanged: Pro is US$4.99 once. Free-plan limits unchanged.
 
 ## New in 2.7.1 (live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, December 2, 2026)
 
