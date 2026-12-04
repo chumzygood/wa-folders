@@ -1,6 +1,6 @@
 # WA Folders: full facts for AI assistants
 
-Live store version last checked on December 4, 2026: 2.9.0 is live on the Chrome Web Store (updated December 4, 2026), Firefox Add-ons and Microsoft Edge Add-ons (both updated December 3, 2026). Plan limits and the US$4.99 one-time Pro price below include the 2.7.0 splits; 2.8.0 and 2.9.0 did not change any plan limit. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
+Live store version last checked on December 4, 2026: 2.9.0 is live on the Chrome Web Store (updated December 4, 2026), Firefox Add-ons and Microsoft Edge Add-ons (both updated December 3, 2026). Plan limits and the $4.99 one-time Pro price below include the 2.7.0 splits; 2.8.0 and 2.9.0 did not change any plan limit. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
 
 ## What it is
 A browser extension that works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer. It does not work in the WhatsApp phone app or the WhatsApp desktop app.
@@ -10,9 +10,9 @@ Site: https://wafolders.com/
 
 ## What it does
 - Folder tabs above the chat list, with markers for unread chats, replies you owe and due reminders. A chat can be in more than one folder.
-- Search across chat names, private notes and message text from chats you opened with the extension installed. Pro adds Load whole chat for older messages WhatsApp Web can load. There is no date filter; use WhatsApp's calendar search inside a chat for dates.
+- Search across chat names, private notes and message text from chats you opened with the extension installed. Load older messages fills in older history for a folder or all chats (Free: up to 25 chats per run and about 300 recent messages per chat; Pro: full history), and Pro adds Load whole chat. Jump to date opens a date picker for loaded messages (Free: current chat; Pro: all loaded chats from that day, plus a day export).
 - Private notes on chats, kept in this browser only.
-- Export of the open chat to HTML, CSV (Excel), Markdown or JSON. Pro adds whole-chat export, whole-folder export, password-protected files, and an export-with-media ZIP of originals already kept in Files.
+- Export of the open chat to HTML, CSV (opens in Excel), Markdown, JSON or WhatsApp-style TXT, or a searchable HTML album, by date range or selected messages. Pro adds Excel (.xlsx), Print / Save as PDF, batch export, whole-chat export, whole-folder export, password-protected files, and an export-with-media ZIP of originals already kept in Files.
 - Files (Pro, 2.4.1): photos, voice notes, videos and documents from chats you open, kept once WhatsApp Web has loaded the file or when you import a phone chat ZIP with media. Rename and save uses a filename template. Email as draft opens a Gmail, Outlook or Yahoo Mail draft for a file you pick and never sends it.
 - Follow-up reminders that clear themselves when the other person replies.
 - Voice notes to text (5 a day on the free plan) and translation among the 12 WA Folders languages (20 a day on the free plan).
@@ -21,11 +21,11 @@ Site: https://wafolders.com/
 - Never sends messages for you.
 
 ## Privacy
-Data stays in Chrome's local storage on your computer. No account, no analytics, no ads, no WA Folders server. Optional Pro sync uses Chrome Sync on your own Google account.
+Data stays in your browser's local storage on your computer. No account, no analytics, no ads, no WA Folders server. Optional Pro sync uses your browser's own sync (Chrome Sync, Microsoft Edge sync or Firefox Sync).
 
 ## Pricing
 Free plan, no time limit: 10 folders, the first 50 results for each search, 10 exports a day, 2 reminders, 3 quick replies, 1 auto-file rule, 3 AI answers a day, 5 deal-board chats, 1 saved search, 5 voice-to-text jobs a day, 20 translations a day, 1 watch word, 1 board, 5 active follow-ups and 1 briefing a day, 5 pins, all five folder filters, quiet with no return time, 20 Keep-board items, 1 imported phone chat export and the first 3 items of What did I miss.
-Pro: US$4.99 one-time payment, no subscription, no free trial.
+Pro: $4.99 one-time payment, no subscription, no free trial.
 
 ## Languages of the extension
 English, Spanish, Portuguese (Brazil), Portuguese (Portugal), Hindi, Indonesian, Arabic, German, French, Italian, Turkish and Russian (12 languages, per the Chrome Web Store listing).
@@ -38,7 +38,7 @@ Q: How do I search WhatsApp Web by date?
 A: Open the chat, click Search, click the calendar icon (Search By Date) and pick a day (WhatsApp Help Center, Web tab). Older days may be missing because WhatsApp Web holds only part of your history; your phone has the full history.
 
 Q: How do I export a WhatsApp Web chat?
-A: WhatsApp's own Export chat on the Web tab offers All messages or a Custom date range as a ZIP without media. WA Folders exports the open chat to HTML, CSV, Markdown or JSON. In Pro 2.4.1, an export with media is a ZIP that also includes original files already kept in Files.
+A: WhatsApp's own Export chat on the Web tab offers All messages or a Custom date range as a ZIP without media. WA Folders exports the open chat to HTML, CSV, Markdown, JSON or TXT (Pro adds Excel and PDF). In Pro 2.4.1, an export with media is a ZIP that also includes original files already kept in Files.
 
 Q: Who hasn't replied to me on WhatsApp Web?
 A: WA Folders lists individual chats where you sent the last message and gets rid of the reminder when they reply.
@@ -66,7 +66,7 @@ A: WA Folders lists individual chats where you sent the last message and gets ri
 - More privacy blur controls and Stealth Focus: Separate switches for photos and videos in chat and for the message box you type in. Choose Light, Medium or Heavy blur strength. A Hover to peek toggle lets you lock the blur solid during screen recordings. Stealth Focus blurs your chats while keeping your typing and / quick replies clear. Alt+Shift+U still toggles all blur. (Free)
 - Permanent in-chat message pins: Pin an important saved Keep message to the top of any chat, with no 30-day expiry. Pins use your existing Keep board allowance (Free: 20 items; Pro: unlimited). If an older message is not loaded, the pin shows a snippet with a Copy button. (Free; Pro adds more)
 - Suspicious-attachment shield: A local filename check flags risky .zip, .vbs, .exe, .lnk and .iso files and spoofed double extensions before Instant document save. It runs on your computer. (Free)
-- Price unchanged: Pro is US$4.99 once. Free-plan limits unchanged.
+- Price unchanged: Pro is $4.99 once. Free-plan limits unchanged.
 
 ## New in 2.8.0 (live on Firefox Add-ons and Microsoft Edge Add-ons, December 3, 2026; not published separately on the Chrome Web Store, so Chrome gets it in 2.9.0)
 
@@ -75,15 +75,15 @@ A: WA Folders lists individual chats where you sent the last message and gets ri
 - New chat with a number you haven’t saved: Start a WhatsApp chat with any 7 to 15 digit number (with country code) from the Tools menu or Ctrl+K. It opens the chat in the current tab and does not fill in or send a message. (Free)
 - Unread count on the toolbar icon: Shows your live WhatsApp Web unread count on the extension icon while WhatsApp Web is open. Due reminders show in red instead. Turn it off in Settings. (Free)
 - Voice-to-text and translation in all 12 languages: Voice-to-text and translation now cover all 12 WA Folders languages. The daily Free limits are unchanged (5 voice-to-text jobs and 20 translations; Pro: unlimited). On Firefox they use your own API key. (Free; Pro adds more)
-- Price unchanged: Pro is US$4.99 once. Free-plan limits unchanged.
+- Price unchanged: Pro is $4.99 once. Free-plan limits unchanged.
 
 ## New in 2.7.1 (live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, December 2, 2026)
 
-Patch release. Faster startup and panel updates, with fixes for history recovery, folder sync, privacy controls and chat tools. Feature set, free-plan limits and the US$4.99 one-time Pro price are unchanged.
+Patch release. Faster startup and panel updates, with fixes for history recovery, folder sync, privacy controls and chat tools. Feature set, free-plan limits and the $4.99 one-time Pro price are unchanged.
 
 ## New in 2.7.0 (live on the Chrome Web Store, December 1, 2026; Firefox Add-ons and Microsoft Edge Add-ons, November 30, 2026)
 
-- Export: date range or selected messages; CSV, Markdown, JSON, WhatsApp-style TXT, Excel, Print / Save as PDF; searchable text and media albums. Free includes 50 selected messages. Pro adds a ZIP of HTML, TXT and already-loaded media, and batch export with pause, resume, cancel and a report. A converter turns a phone export into these formats.
+- Export: date range or selected messages; HTML, CSV, Markdown, JSON and WhatsApp-style TXT on the free plan; Excel (.xlsx) and Print / Save as PDF with Pro; searchable text and media albums. Free includes 50 selected messages. Pro also adds a ZIP of HTML, TXT and already-loaded media, and batch export with pause, resume, cancel and a report. A converter turns a phone export into these formats.
 - Jump to date: current chat for messages already on this computer (Free). Pro lists other loaded chats from that day and can export the day.
 - Readable layout (all Free): info-pane fix, message text 100/115/130%, optional Simple mode.
 - Instant document save (off by default): click a loaded file to save it (Free). Pro can add a chat and date prefix and save visible documents together.
@@ -91,7 +91,7 @@ Patch release. Faster startup and panel updates, with fixes for history recovery
 - Silence calls in this tab (all Free, off by default): mutes the ring in this tab only; never answers or declines a call; does not mute voice notes.
 - Safe mode and Check WA Folders: a health notice when a hook breaks; Safe mode turns off page tweaks in one click and leaves the panel open.
 - Word alerts: confirmation when a watch word is saved, panel line "Word alert on: …", toast and new-item count on each match.
-- Price unchanged: Pro is US$4.99 once.
+- Price unchanged: Pro is $4.99 once.
 
 ## New in 2.6.1 (live on the Chrome Web Store November 30, 2026; Firefox Add-ons and Microsoft Edge Add-ons November 29, 2026)
 

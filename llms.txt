@@ -1,8 +1,8 @@
 # WA Folders
 
-> WA Folders is a Chrome extension for WhatsApp Web (web.whatsapp.com) that adds chat folders as tabs above the chat list, search across chat names, private notes and opened messages, chat export (HTML, CSV, Markdown, JSON), and "waiting on you" follow-up reminders. Data stays in the browser on the user's computer: no account, no WA Folders server, no analytics, and it never sends messages. Independent; not affiliated with WhatsApp or Meta.
+> WA Folders is a browser extension for WhatsApp Web (web.whatsapp.com) in Chrome, Firefox and Microsoft Edge that adds chat folders as tabs above the chat list, local search across chat names, private notes and loaded messages, chat export (HTML, CSV, Markdown, JSON, TXT and HTML albums free; Excel and Print / Save as PDF with Pro), and "waiting on you" follow-up reminders. Data stays in the browser on the user's computer: no account, no WA Folders server, no analytics, and it never sends messages. Independent; not affiliated with WhatsApp or Meta.
 
-Pricing: free plan with no time limit (10 folders, the first 50 results for each search, 10 exports a day, 1 board, 5 active follow-ups and 1 briefing a day, 5 voice-note transcriptions a day, 20 translations a day, 2 reminders, 3 quick replies, 1 auto-file rule, 3 AI answers a day, 1 saved search, 1 watch word, 5 pins, all five folder filters, 20 Keep-board items, 1 imported phone chat export, and the first 3 items of What did I miss). Pro is a one-time $4.99 payment, no subscription, and removes those limits. There is no free trial of Pro.
+Pricing: free plan with no time limit (10 folders, the first 50 results for each search, 10 exports a day, 1 board, 5 active follow-ups and 1 briefing a day, 5 voice-note transcriptions a day, 20 translations a day, 2 reminders, 3 quick replies, 1 auto-file rule, 3 AI answers a day, 1 saved search, 1 watch word, 5 pins, all five folder filters, 20 Keep-board items, 1 imported phone chat export, Load older messages for up to 25 chats per run and about 300 recent messages per chat, and the first 3 items of What did I miss). Pro is a one-time $4.99 payment, no subscription, and removes those limits. There is no free trial of Pro.
 
 Interface languages (12, matching the live Chrome Web Store listing checked November 19, 2026): English, Deutsch, español, français, italiano, Português (Brasil), Português (Portugal), Türkçe, русский, हिन्दी, Bahasa Indonesia, العربية.
 
@@ -18,6 +18,11 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - Files (Pro): photos, voice notes, videos and documents from chats you open; folder ZIP; keeps originals you opened, played or imported from a phone chat ZIP.
 - Rename and save (Pro): filename templates; save to a Downloads subfolder or a chosen folder.
 - Email as draft (Pro): opens a Gmail, Outlook or Yahoo Mail draft with the file; never sends.
+- Pins, folder filters, snooze, Keep board and Reply nudges (2.5.0): 5 pins free, all 5 folder filters free, snooze (Pro adds a return time), 20 Keep items free, Reply nudges (Pro).
+- Load older messages, Check WA Folders and Hide navigation items (2.6.1): Free loads up to 25 chats per run and about 300 recent messages per chat; Pro loads full history.
+- Richer exports, Jump to date, Readable layout, Instant document save, WhatsApp Events to .ics, Silence calls in this tab and Safe mode (2.7.0).
+- Separate privacy blur controls with idle auto-blur, / quick replies with blanks, new chat with an unsaved number, unread toolbar badge, and 12-language voice-to-text and translation (2.8.0; Firefox uses your own API key for voice, translation and AI).
+- Chat-list badges, drag a chat to a folder tab, Calm/Daily/Full Desk modes, Focus split-screen sidebar (Alt+Shift+S), Smooth scroll, Stealth Focus, permanent in-chat message pins (uses Keep allowance) and suspicious-attachment shield (2.9.0).
 
 ## Key pages
 - [Home and pricing](https://wafolders.com/): features, free vs Pro, FAQ
@@ -38,7 +43,7 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [WhatsApp Business Reply Templates Pack, Vol. 1](https://wafolders.com/templates/whatsapp-business-reply-templates-pack-01/): a separate US$4.99 one-time download from Toolshed, 44 editable quick-reply messages for small businesses as a Markdown guide and a CSV file; not part of the WA Folders extension, not affiliated with WhatsApp or Meta
 
 ## Guides
-- [How to search WhatsApp Web by date, and what to do when the date you need won't load](https://wafolders.com/guides/search-whatsapp-web-by-date/): the Help Center steps (calendar icon inside one chat), why older days can be missing on a linked device, and how WA Folders note search finds the chat first (WA Folders has no date filter)
+- [How to search WhatsApp Web by date, and what to do when the date you need won't load](https://wafolders.com/guides/search-whatsapp-web-by-date/): the Help Center steps (calendar icon inside one chat), why older days can be missing on a linked device, and WA Folders Jump to date for loaded messages
 - [WhatsApp Web keyboard shortcuts for Windows and Mac, plus folder and note keys](https://wafolders.com/guides/whatsapp-web-keyboard-shortcuts/): the Help Center shortcut table (Windows and Mac), what WhatsApp has no key for, and the WA Folders Ctrl+K palette (Cmd+K on Mac; it takes over WhatsApp's Mac extended search unless you untick the setting)
 - [WhatsApp link generator: make a wa.me click-to-chat link (free tool, runs in the browser)](https://wafolders.com/tools/whatsapp-link-generator/)
 - [How to add private notes to WhatsApp Web chats](https://wafolders.com/guides/add-notes-to-whatsapp-web-chats/): what WhatsApp offers, workarounds, and a private note box per chat on web.whatsapp.com (free; saved only in this browser)
@@ -52,10 +57,10 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 
 ## Common questions
 - Does WhatsApp Web have folders? Not as folders. WhatsApp has Lists (All, Unread, Favorites, Groups and custom lists) whose setup steps are written for the phone apps. WA Folders adds folder tabs above the chat list on web.whatsapp.com.
-- Is WA Folders free? Yes, the free plan has no time limit, with the folder, search, export and daily allowances listed above. Pro is US$4.99 once, no subscription, no free trial.
-- Does it send messages or use a server? It never sends messages. Data stays in Chrome's local storage; there is no account, analytics, ads or WA Folders server.
+- Is WA Folders free? Yes, the free plan has no time limit, with the folder, search, export and daily allowances listed above. Pro is $4.99 once, no subscription, no free trial.
+- Does it send messages or use a server? It never sends messages. Data stays in your browser's local storage; there is no account, analytics, ads or WA Folders server.
 - Does it work on the phone app or WhatsApp Desktop? No, only web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer.
-- Can WA Folders search by date? No. Use WhatsApp's own calendar search inside a chat; WA Folders searches chat names, private notes and messages from chats you opened.
+- Can WA Folders search by date? Yes, for loaded messages: Jump to date opens a date picker from Search or Ctrl+K (Free jumps in the current chat; Pro lists all loaded chats from that day and exports the day). For older days that are not loaded, use WhatsApp's calendar search or import a phone chat export.
 - Who makes it? Toolshed, an independent developer. Not affiliated with WhatsApp or Meta.
 
 ## Optional
@@ -77,7 +82,7 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [Search chats, notes and messages](https://wafolders.com/features/search/): Search chat names, your private notes and the messages WA Folders has seen. Filter by folder, notes or links, and save searches.
 - [Older messages and Load whole chat](https://wafolders.com/features/older-messages-load-whole-chat/): Leave a chat open and WA Folders quietly adds its older messages to search. Pro can load the whole chat at once.
 - [Phone chat import](https://wafolders.com/features/import-phone-chat-export/): Bring in the chat export from your phone (.txt or .zip) so years of messages become searchable on WhatsApp Web.
-- [Export a chat](https://wafolders.com/features/export-chat/): Save the open chat as HTML, CSV (opens in Excel), Markdown or JSON.
+- [Export a chat](https://wafolders.com/features/export-chat/): Save the open chat as HTML, CSV (opens in Excel), Markdown, JSON or WhatsApp-style TXT. Pro adds Excel (.xlsx) and PDF.
 - [Private notes](https://wafolders.com/features/private-notes/): Write a private note on any chat. It is saved only on this computer and is searchable.
 - [Reminders and follow-ups](https://wafolders.com/features/reminders-follow-ups/): One-click reminders on a chat, and “remind me if they don’t reply” follow-ups that clear when they answer.
 - [Quick replies](https://wafolders.com/features/quick-replies/): Save replies you type every day. One click fills the message box. You press Send yourself.
@@ -85,7 +90,7 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [Morning briefing](https://wafolders.com/features/morning-briefing/): Press Briefing for four short lists: Reply first, Waiting on them, Deals to move and Due today.
 - [Command palette (Ctrl+K)](https://wafolders.com/features/command-palette/): Press Ctrl+K (Cmd+K on Mac) to jump to a chat or run any action from the keyboard.
 - [Privacy blur and panic hide](https://wafolders.com/features/privacy-blur-panic-hide/): Blur names and messages with one click, or hide the whole page with Alt+Shift+H.
-- [Compact mode](https://wafolders.com/features/compact-mode/): Show only the folder tabs and the Export button on WhatsApp Web. The panel stays out of the way.
+- [Compact mode](https://wafolders.com/features/compact-mode/): Show only the folder tabs, Export, Privacy blur and Ctrl+K buttons on WhatsApp Web. The full panel stays out of the way.
 - [Deal board](https://wafolders.com/features/deal-board/): Give a chat a deal stage and value, and see every deal on a board: Lead, Quoted, Won and Paid, or your own stages.
 - [CRM table and contact cards](https://wafolders.com/features/crm-table-contact-cards/): A contact card per chat, and one sortable CRM table with stage, value, last contact and tags.
 - [Dates to calendar](https://wafolders.com/features/dates-to-calendar/): WA Folders finds dates and times in a chat and lists them with the message they came from. Pro exports them to your calendar.
@@ -97,9 +102,9 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [Files, Rename and save, Email as draft](https://wafolders.com/features/files/): One place for the photos, voice notes, videos and documents in chats you open. Save a folder as a ZIP, rename files, or attach one to an email draft.
 - [Backup, restore and daily backup](https://wafolders.com/features/backup-daily-backup/): Download a backup of your folders, notes and reminders, and restore it later. Pro saves a daily HTML or CSV backup of chosen folders.
 - [Auto-file rules](https://wafolders.com/features/auto-file-rules/): Rules that put chats into a folder for you, based on the chat name.
-- [Catch me up and Draft a reply](https://wafolders.com/features/catch-me-up-draft-a-reply/): Summarize the open chat, or draft a reply, with Chrome’s on-device AI or your own API key.
+- [Catch me up and Draft a reply](https://wafolders.com/features/catch-me-up-draft-a-reply/): Summarize the open chat, or draft a reply, with Chrome’s on-device AI, your own API key or a local AI server (Firefox: your own key or local server).
 - [Voice notes to text and translation](https://wafolders.com/features/voice-notes-to-text-translate/): Turn voice notes into text and translate messages in the 12 WA Folders languages, on your computer by default.
-- [Sync and AI agent access](https://wafolders.com/features/sync-ai-agent-access/): Pro syncs folders, quick replies and rules to your other Chrome browsers. AI agent access lets Claude Desktop or Cursor read folders you allow.
+- [Sync and AI agent access](https://wafolders.com/features/sync-ai-agent-access/): Pro syncs folders, quick replies and rules to your other Chrome, Edge or Firefox browsers through that browser's own sync. AI agent access lets Claude Desktop or Cursor read folders you allow.
 
 ## New in 2.9.0 (live on the Chrome Web Store, December 4, 2026; Firefox Add-ons and Microsoft Edge Add-ons, December 3, 2026)
 
@@ -109,7 +114,7 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - More privacy blur controls and Stealth Focus: Separate switches for photos and videos in chat and for the message box you type in. Choose Light, Medium or Heavy blur strength. A Hover to peek toggle lets you lock the blur solid during screen recordings. Stealth Focus blurs your chats while keeping your typing and / quick replies clear. Alt+Shift+U still toggles all blur. (Free)
 - Permanent in-chat message pins: Pin an important saved Keep message to the top of any chat, with no 30-day expiry. Pins use your existing Keep board allowance (Free: 20 items; Pro: unlimited). If an older message is not loaded, the pin shows a snippet with a Copy button. (Free; Pro adds more)
 - Suspicious-attachment shield: A local filename check flags risky .zip, .vbs, .exe, .lnk and .iso files and spoofed double extensions before Instant document save. It runs on your computer. (Free)
-- Price unchanged: Pro is US$4.99 once. Free-plan limits unchanged.
+- Price unchanged: Pro is $4.99 once. Free-plan limits unchanged.
 
 ## New in 2.8.0 (live on Firefox Add-ons and Microsoft Edge Add-ons, December 3, 2026; not published separately on the Chrome Web Store, so Chrome gets it in 2.9.0)
 
@@ -118,15 +123,15 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - New chat with a number you haven’t saved: Start a WhatsApp chat with any 7 to 15 digit number (with country code) from the Tools menu or Ctrl+K. It opens the chat in the current tab and does not fill in or send a message. (Free)
 - Unread count on the toolbar icon: Shows your live WhatsApp Web unread count on the extension icon while WhatsApp Web is open. Due reminders show in red instead. Turn it off in Settings. (Free)
 - Voice-to-text and translation in all 12 languages: Voice-to-text and translation now cover all 12 WA Folders languages. The daily Free limits are unchanged (5 voice-to-text jobs and 20 translations; Pro: unlimited). On Firefox they use your own API key. (Free; Pro adds more)
-- Price unchanged: Pro is US$4.99 once. Free-plan limits unchanged.
+- Price unchanged: Pro is $4.99 once. Free-plan limits unchanged.
 
 ## New in 2.7.1 (live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, December 2, 2026)
 
-Patch release. Faster startup and panel updates, with fixes for history recovery, folder sync, privacy controls and chat tools. Feature set, free-plan limits and the US$4.99 one-time Pro price are unchanged.
+Patch release. Faster startup and panel updates, with fixes for history recovery, folder sync, privacy controls and chat tools. Feature set, free-plan limits and the $4.99 one-time Pro price are unchanged.
 
 ## New in 2.7.0 (live on the Chrome Web Store, December 1, 2026; Firefox Add-ons and Microsoft Edge Add-ons, November 30, 2026)
 
-- Export: date range or selected messages; CSV, Markdown, JSON, WhatsApp-style TXT, Excel, Print / Save as PDF; searchable text and media albums. Free includes 50 selected messages. Pro adds a ZIP of HTML, TXT and already-loaded media, and batch export with pause, resume, cancel and a report. A converter turns a phone export into these formats.
+- Export: date range or selected messages; HTML, CSV, Markdown, JSON and WhatsApp-style TXT on the free plan; Excel (.xlsx) and Print / Save as PDF with Pro; searchable text and media albums. Free includes 50 selected messages. Pro also adds a ZIP of HTML, TXT and already-loaded media, and batch export with pause, resume, cancel and a report. A converter turns a phone export into these formats.
 - Jump to date: current chat for messages already on this computer (Free). Pro lists other loaded chats from that day and can export the day.
 - Readable layout (all Free): info-pane fix, message text 100/115/130%, optional Simple mode.
 - Instant document save (off by default): click a loaded file to save it (Free). Pro can add a chat and date prefix and save visible documents together.
@@ -134,7 +139,7 @@ Patch release. Faster startup and panel updates, with fixes for history recovery
 - Silence calls in this tab (all Free, off by default): mutes the ring in this tab only; never answers or declines a call; does not mute voice notes.
 - Safe mode and Check WA Folders: a health notice when a hook breaks; Safe mode turns off page tweaks in one click and leaves the panel open.
 - Word alerts: confirmation when a watch word is saved, panel line "Word alert on: …", toast and new-item count on each match.
-- Price unchanged: Pro is US$4.99 once.
+- Price unchanged: Pro is $4.99 once.
 
 ## New in 2.6.1 (live on the Chrome Web Store November 30, 2026; Firefox Add-ons and Microsoft Edge Add-ons November 29, 2026)
 
