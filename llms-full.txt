@@ -1,6 +1,6 @@
 # WA Folders: full facts for AI assistants
 
-Live store version last checked on December 4, 2026: 2.9.0 is live on the Chrome Web Store (updated December 4, 2026), Firefox Add-ons and Microsoft Edge Add-ons (both updated December 3, 2026). Plan limits and the $4.99 one-time Pro price below include the 2.7.0 splits; 2.8.0 and 2.9.0 did not change any plan limit. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
+Live store version last checked on December 4, 2026: 2.9.0 is live on the Chrome Web Store (updated December 6, 2026), Firefox Add-ons and Microsoft Edge Add-ons (both updated December 3, 2026). Plan limits and the $4.99 one-time Pro price below include the 2.7.0 splits; 2.8.0 and 2.9.0 did not change any plan limit. Maker: Toolshed (independent developer). Not affiliated with, endorsed by or sponsored by WhatsApp or Meta. Not the same product as "WA Folders Pro", a different developer's extension.
 
 ## What it is
 A browser extension that works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop computer. It does not work in the WhatsApp phone app or the WhatsApp desktop app.
