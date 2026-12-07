@@ -11,27 +11,27 @@
     ptbr: 26993019
   };
   var P = {
-    wa: { name: "WA Folders", magnet: "wa-morning-digest", support: "toolshed+wafolders@mail.grokbot.com", privacy: "https://wafolders.com/privacy.html" },
-    cs: { name: "ConvoShelf", magnet: "cs-ai-chat-checklist", support: "toolshed+convoshelf@mail.grokbot.com", privacy: "https://convoshelf.com/privacy.html" },
-    tk: { name: "Typed & Kept", magnet: "tk-form-recovery-cheat-sheet", support: "toolshed+typedandkept@mail.grokbot.com", privacy: "https://typedandkept.app/privacy.html" }
+    wa: { name: "WA Folders", magnet: "wa-morning-digest", support: "toolshed+wafolders@mail.grokbot.com", privacy: "https://wafolders.com/privacy.html", guide: "https://wafolders.com/free/morning-digest/guide/" },
+    cs: { name: "ConvoShelf", magnet: "cs-ai-chat-checklist", support: "toolshed+convoshelf@mail.grokbot.com", privacy: "https://convoshelf.com/privacy.html", guide: "https://convoshelf.com/free/ai-chat-checklist/guide/" },
+    tk: { name: "Typed & Kept", magnet: "tk-form-recovery-cheat-sheet", support: "toolshed+typedandkept@mail.grokbot.com", privacy: "https://typedandkept.app/privacy.html", guide: "https://typedandkept.app/free/form-recovery-cheat-sheet/guide/" }
   };
   var T = {
     en: {
       label: "Email",
-      consent: function (p) { return "By signing up you agree to get the free guide and occasional emails about WA Folders, ConvoShelf and Typed & Kept (updates, tips, new features). One click unsubscribes. We never sell or share your address."; },
+      consent: function (p) { return "By signing up you agree to get the free guide now, 3 short welcome emails over the next 9 days, then an email only when something new ships for WA Folders, ConvoShelf or Typed & Kept. One click unsubscribes. We never sell or share your address."; },
       privacy: "Privacy policy",
       sending: "Sending\u2026",
-      ok: "Done. Check your inbox for your free guide (look in Promotions or Spam if it isn't there in a few minutes).",
+      ok: "Done. Your free guide is on its way (check Promotions or Spam). Want it now?",
       check: "Almost done: please complete the quick check below.",
       invalid: "Please enter a valid email address.",
       fail: function (p) { return "Something went wrong. Please try again, or email " + p.support + "."; }
     },
     "pt-BR": {
       label: "E-mail",
-      consent: function (p) { return "Ao se inscrever, voc\u00ea aceita receber o guia gr\u00e1tis e e-mails ocasionais sobre WA Folders, ConvoShelf e Typed & Kept (novidades, dicas e recursos). Cancele com um clique. Nunca vendemos nem compartilhamos seu endere\u00e7o."; },
+      consent: function (p) { return "Ao se inscrever, voc\u00ea aceita receber o guia gr\u00e1tis agora, 3 e-mails curtos de boas-vindas nos pr\u00f3ximos 9 dias e depois s\u00f3 quando houver novidade do WA Folders, ConvoShelf ou Typed & Kept. O guia e os e-mails est\u00e3o em ingl\u00eas. Cancele com um clique. Nunca vendemos nem compartilhamos seu endere\u00e7o."; },
       privacy: "Pol\u00edtica de privacidade",
       sending: "Enviando\u2026",
-      ok: "Pronto. Veja sua caixa de entrada para o guia gr\u00e1tis (confira Promo\u00e7\u00f5es ou Spam se n\u00e3o chegar em alguns minutos).",
+      ok: "Pronto. O guia gr\u00e1tis est\u00e1 a caminho (veja Promo\u00e7\u00f5es ou Spam). Quer agora?",
       check: "Quase l\u00e1: conclua a verifica\u00e7\u00e3o r\u00e1pida abaixo.",
       invalid: "Digite um endere\u00e7o de e-mail v\u00e1lido.",
       fail: function (p) { return "N\u00e3o deu certo. Tente de novo, ou escreva para " + p.support + "."; }
@@ -59,7 +59,7 @@
       ["fields[signup_source]", c.source],
       ["fields[lead_magnet]", P[product].magnet],
       ["fields[language]", lang],
-      ["fields[consent_text]", consentText.slice(0, 250)]
+      ["fields[consent_text]", consentText.slice(0, 400)]
     ];
     c.tags.forEach(function (t) { parts.push(["tags[]", String(t)]); });
     return parts.map(function (kv) { return encodeURIComponent(kv[0]) + "=" + encodeURIComponent(kv[1]); }).join("&");
@@ -89,7 +89,7 @@
             if (ev.origin === "https://app.kit.com" && ev.data && ev.data.name === "ckjs:guard:size" && ev.data.height) f.style.height = Math.min(ev.data.height + 20, 600) + "px";
           });
         } else if (d && (d.status === "success" || d.status === "ok")) {
-          statusEl.className = "status ok"; statusEl.textContent = t.ok; emailInput.value = "";
+          statusEl.className = "status ok"; statusEl.textContent = t.ok; var g=document.createElement("a"); g.href=P[product].guide; g.textContent=(lang==="pt-BR"?" Abrir o guia":" Open the guide"); statusEl.appendChild(g); emailInput.value = "";
           try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "signup-" + product + "-" + context(product, sourceAttr, lang).source, event: true }); } catch (e) {}
         } else {
           statusEl.className = "status err"; statusEl.textContent = t.fail(p);
@@ -129,6 +129,7 @@
 
   // Legacy WA Folders home forms (form.js-signup) now go to the same list.
   function enhanceLegacy(form) {
+    form.hidden = false;
     var lang = form.getAttribute("data-lang") || "en";
     var t = T[lang] || T.en;
     var status = form.parentElement.querySelector(".status") || (function () { var s = document.createElement("p"); s.className = "status"; form.parentElement.appendChild(s); return s; })();
@@ -145,8 +146,8 @@
     if (document.getElementById("ks-style")) return;
     var st = document.createElement("style"); st.id = "ks-style";
     st.textContent = ".kit-signup{max-width:40rem}.kit-signup .ks-label{display:block;font-weight:600;margin:0 0 .3rem}" +
-      ".kit-signup .ks-row{display:flex;gap:.5rem;flex-wrap:wrap}.kit-signup input[type=email]{flex:1 1 15rem;min-width:0;padding:.65rem .75rem;font:inherit;border:1px solid #8a9a92;border-radius:8px;background:#fff;color:#111}" +
-      ".kit-signup button{padding:.65rem 1.1rem;font:inherit;font-weight:700;border:0;border-radius:8px;background:#0b6b4f;color:#fff;cursor:pointer}.kit-signup button:disabled{opacity:.6}" +
+      ".kit-signup .ks-row{display:flex;gap:.5rem;flex-wrap:wrap}.kit-signup input[type=email]{flex:1 1 15rem;min-width:0;padding:.65rem .75rem;font:inherit;border:1px solid #6b7c73;border-radius:8px;background:#fff;color:#111}" +
+      ".kit-signup button{padding:.65rem 1.1rem;font:inherit;font-weight:700;border:0;border-radius:8px;background:var(--ks-btn,#0b6b4f);color:#fff;cursor:pointer}.kit-signup button:disabled{opacity:.6}" +
       ".kit-signup .ks-hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}" +
       ".ks-consent{font-size:.85rem;line-height:1.45;opacity:.85;margin:.5rem 0 0;max-width:40rem}.kit-signup .status,.signup .status{margin:.4rem 0 0;font-size:.92rem}.status.err{color:#a3261b}.status.ok{color:#0b6b4f;font-weight:600}";
     document.head.appendChild(st);

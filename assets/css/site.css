@@ -95,7 +95,7 @@ blockquote p:last-child,.callout p:last-child{margin-bottom:0}
 .home details>p{max-width:var(--measure)}
 .endbox,.final{padding:2rem;border-radius:var(--radius);background:#e1f1e7;margin:2.5rem auto}.final,.endbox h2{margin-top:0}
 .endbox h2,.final h2{font-size:1.65rem}.home .closing{background:var(--deep);color:#e8f3eb}
-.closing h2,.closing a:not(.btn){color:white}.closing .action{color:var(--deep);background:#bcf0d0;border-color:#bcf0d0}
+.closing h2,.closing a:not(.btn):not(.action){color:white}.closing .action{color:var(--deep);background:#bcf0d0;border-color:#bcf0d0}
 input,select,textarea{border:1px solid #9aafa4;padding:.65rem;border-radius:7px;background:white;color:var(--ink);font:inherit;max-width:100%}
 .signup{max-width:42rem;margin:2rem 0 0;border-top:1px solid #b7cabc;padding-top:1rem}
 .signup form{display:flex;align-items:end;gap:.7rem;flex-wrap:wrap}.signup label{display:grid;font-size:.9rem}
@@ -182,6 +182,8 @@ table{border-collapse:collapse;width:100%;font-size:.94rem;line-height:1.55;text
 .legacy-details .feat,.legacy-details .feature{margin:1.5rem 0}
 .legacy-details h2{font-size:1.6rem}.legacy-details details summary{color:var(--pine)}
 .closing input{color:var(--ink)}.closing .signup button{background:#d3eedc;color:#123d32}
+.closing .status.err{color:#ffc2b8}.closing .status.ok{color:#b7f5d5}
+.closing :focus-visible{outline-color:#ffd166}
 .footer-brand a[hreflang]{padding-right:.35rem}
 @media(max-width:740px){.feature-intro{grid-template-columns:1fr}.feature-intro .product-view{justify-self:start;max-width:100%;width:100%}.feature-intro img{max-height:210px;object-fit:cover;object-position:top}}
 .sitebar .action,.btn,.section-link,.skip-link,button,summary{min-width:44px;min-height:44px}
