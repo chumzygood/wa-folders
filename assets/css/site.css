@@ -181,7 +181,7 @@ table{border-collapse:collapse;width:100%;font-size:.94rem;line-height:1.55;text
 .byline span:empty{display:none}
 .legacy-details .feat,.legacy-details .feature{margin:1.5rem 0}
 .legacy-details h2{font-size:1.6rem}.legacy-details details summary{color:var(--pine)}
-.closing input{color:var(--ink)}.closing .signup button{background:#d3eedc;color:#123d32}
+.closing input{color:var(--ink);border-color:#6b7c73}.closing .signup button{background:#d3eedc;color:#123d32}
 .closing .status.err{color:#ffc2b8}.closing .status.ok{color:#b7f5d5}
 .closing :focus-visible{outline-color:#ffd166}
 .footer-brand a[hreflang]{padding-right:.35rem}
