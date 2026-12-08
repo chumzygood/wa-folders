@@ -21,7 +21,7 @@
       consent: function (p) { return "By signing up you agree to get the free guide now, 3 short welcome emails over the next 9 days, then an email only when something new ships for WA Folders, ConvoShelf or Typed & Kept. One click unsubscribes. We never sell or share your address."; },
       privacy: "Privacy policy",
       sending: "Sending\u2026",
-      ok: "Done. Your free guide is on its way (check Promotions or Spam). Want it now?",
+      ok: "Almost done: check your email and click the confirmation link to get your free guide. If it is not there in a minute, look in Promotions or Spam. Want to read it now?",
       check: "Almost done: please complete the quick check below.",
       invalid: "Please enter a valid email address.",
       fail: function (p) { return "Something went wrong. Please try again, or email " + p.support + "."; }
@@ -31,12 +31,23 @@
       consent: function (p) { return "Ao se inscrever, voc\u00ea aceita receber o guia gr\u00e1tis agora, 3 e-mails curtos de boas-vindas nos pr\u00f3ximos 9 dias e depois s\u00f3 quando houver novidade do WA Folders, ConvoShelf ou Typed & Kept. O guia e os e-mails est\u00e3o em ingl\u00eas. Cancele com um clique. Nunca vendemos nem compartilhamos seu endere\u00e7o."; },
       privacy: "Pol\u00edtica de privacidade",
       sending: "Enviando\u2026",
-      ok: "Pronto. O guia gr\u00e1tis est\u00e1 a caminho (veja Promo\u00e7\u00f5es ou Spam). Quer agora?",
+      ok: "Quase pronto: verifique seu e-mail e clique no link de confirma\u00e7\u00e3o para receber o guia gr\u00e1tis. Se n\u00e3o chegar em um minuto, veja Promo\u00e7\u00f5es ou Spam. Quer ler agora?",
       check: "Quase l\u00e1: conclua a verifica\u00e7\u00e3o r\u00e1pida abaixo.",
       invalid: "Digite um endere\u00e7o de e-mail v\u00e1lido.",
       fail: function (p) { return "N\u00e3o deu certo. Tente de novo, ou escreva para " + p.support + "."; }
     }
   };
+
+  // GoatCounter events (no personal data): form-view, form-submit, form-captcha, form-error. Waits briefly for count.js.
+  function gcEvent(name) {
+    var tries = 0;
+    (function go() {
+      try {
+        if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: name, event: true, title: name }); return; }
+      } catch (e) { return; }
+      if (++tries < 12) setTimeout(go, 500);
+    })();
+  }
 
   function clean(s, n) { return String(s || "").replace(/[^A-Za-z0-9._\/-]/g, "").slice(0, n || 64); }
   function validEmail(v) { v = (v || "").trim(); return v.length > 3 && v.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
@@ -70,6 +81,8 @@
     var email = emailInput.value || "";
     if (honey && honey.value) { statusEl.textContent = t.ok; return; }
     if (!validEmail(email)) { statusEl.textContent = t.invalid; statusEl.className = "status err"; emailInput.focus(); return; }
+    var evSrc = context(product, sourceAttr, lang).source;
+    gcEvent("form-submit-" + product + "-" + evSrc);
     var btn = form.querySelector('button[type="submit"]');
     if (btn) btn.disabled = true;
     statusEl.className = "status"; statusEl.textContent = t.sending;
@@ -80,6 +93,7 @@
     }).then(function (r) { return r.json().catch(function () { return {}; }); })
       .then(function (d) {
         if (d && d.status === "quarantined" && d.url && /^https:\/\/app\.kit\.com\//.test(d.url)) {
+          gcEvent("form-captcha-" + product + "-" + evSrc);
           statusEl.className = "status"; statusEl.textContent = t.check;
           var f = document.createElement("iframe");
           f.src = d.url; f.title = "Security check"; f.className = "kit-guard";
@@ -92,11 +106,23 @@
           statusEl.className = "status ok"; statusEl.textContent = t.ok; var g=document.createElement("a"); g.href=P[product].guide; g.textContent=(lang==="pt-BR"?" Abrir o guia":" Open the guide"); statusEl.appendChild(g); emailInput.value = "";
           try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "signup-" + product + "-" + context(product, sourceAttr, lang).source, event: true }); } catch (e) {}
         } else {
+          gcEvent("form-error-" + product + "-" + evSrc);
           statusEl.className = "status err"; statusEl.textContent = t.fail(p);
         }
       })
-      .catch(function () { statusEl.className = "status err"; statusEl.textContent = t.fail(p); })
+      .catch(function () { gcEvent("form-error-" + product + "-" + evSrc); statusEl.className = "status err"; statusEl.textContent = t.fail(p); })
       .then(function () { if (btn) btn.disabled = false; });
+  }
+
+  // Count one "form-view" event the first time at least half of a form is on screen.
+  function watchView(el, name) {
+    if (!("IntersectionObserver" in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) { gcEvent(name); io.disconnect(); return; }
+      }
+    }, { threshold: 0.5 });
+    io.observe(el);
   }
 
   // Render <div class="kit-signup" data-product="wa|cs|tk" data-source="home" data-lang="en" data-button="..."></div>
@@ -121,6 +147,7 @@
     var a = document.createElement("a"); a.href = p.privacy; a.textContent = t.privacy + "."; consent.appendChild(a);
     var status = document.createElement("p"); status.className = "status"; status.setAttribute("role", "status"); status.setAttribute("aria-live", "polite");
     box.appendChild(form); box.appendChild(consent); box.appendChild(status);
+    watchView(box, "form-view-" + product + "-" + context(product, box.getAttribute("data-source"), lang).source);
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
       submit(form, form.querySelector('input[type="email"]'), status, product, box.getAttribute("data-source"), lang, form.querySelector('input[name="website"]'));
@@ -136,6 +163,7 @@
     var consent = document.createElement("p"); consent.className = "ks-consent"; consent.textContent = t.consent(P.wa) + " ";
     var a = document.createElement("a"); a.href = P.wa.privacy; a.textContent = t.privacy + "."; consent.appendChild(a);
     form.parentNode.insertBefore(consent, form.nextSibling);
+    watchView(form, "form-view-wa-" + context("wa", form.getAttribute("data-source") || "home", lang).source);
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
       submit(form, form.querySelector('input[name="email"]'), status, "wa", form.getAttribute("data-source") || "home", lang, form.querySelector('input[name="website"]'));
