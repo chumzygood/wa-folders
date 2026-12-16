@@ -71,10 +71,10 @@ A: WA Folders lists individual chats where you sent the last message and gets ri
 ## New in 2.8.0 (live on Firefox Add-ons and Microsoft Edge Add-ons, December 3, 2026; not published separately on the Chrome Web Store, so Chrome gets it in 2.9.0)
 
 - Separate privacy blur controls and idle auto-blur: Blur chat names, profile photos, chat-list previews and the messages in the open chat separately. Optionally turn blur on by itself after 1, 5 or 15 minutes idle in the tab. (Free)
-- / quick replies with fill-in blanks: Type / at the start of an empty message box to search and insert a saved quick reply. Replies with blanks like {order} or {date} open a small form first. Nothing is ever sent for you. The existing quick-reply allowance applies (Free: 3; Pro: unlimited). (Free; Pro adds more)
+- / quick replies with fill-in blanks: Type / at the start of an empty message box to search and insert a saved quick reply. Replies with blanks like {order} or {date} open a small form first. Nothing is ever sent for you. The existing quick-reply allowance applies (Free: 3; Pro removes that limit). (Free; Pro adds more)
 - New chat with a number you haven’t saved: Start a WhatsApp chat with any 7 to 15 digit number (with country code) from the Tools menu or Ctrl+K. It opens the chat in the current tab and does not fill in or send a message. (Free)
 - Unread count on the toolbar icon: Shows your live WhatsApp Web unread count on the extension icon while WhatsApp Web is open. Due reminders show in red instead. Turn it off in Settings. (Free)
-- Voice-to-text and translation in all 12 languages: Voice-to-text and translation now cover all 12 WA Folders languages. The daily Free limits are unchanged (5 voice-to-text jobs and 20 translations; Pro: unlimited). On Firefox they use your own API key. (Free; Pro adds more)
+- Voice-to-text and translation in all 12 languages: Voice-to-text and translation now cover all 12 WA Folders languages. The daily Free limits are unchanged (5 voice-to-text jobs and 20 translations; Pro removes those limits). On Firefox they use your own API key. (Free; Pro adds more)
 - Price unchanged: Pro is $4.99 once. Free-plan limits unchanged.
 
 ## New in 2.7.1 (live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons, December 2, 2026)
