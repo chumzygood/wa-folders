@@ -6,7 +6,7 @@ Browser extension for [WhatsApp Web](https://web.whatsapp.com) in Chrome, Firefo
 
 **Site:** [https://wafolders.com/](https://wafolders.com/) · [Português (Brasil)](https://wafolders.com/pt-br/) · [vs WhatsApp Lists](https://wafolders.com/compare/)
 
-Current store versions: Chrome Web Store 2.9.3, updated December 17, 2026; Firefox Add-ons and Microsoft Edge Add-ons 2.9.3, updated December 17, 2026. Made by Chanoch Kamelhar (`toolshed+wafolders@mail.grokbot.com`). Not affiliated with WhatsApp or Meta.
+Current store versions: Chrome Web Store 2.9.4, updated December 22, 2026; Firefox Add-ons 2.9.4, updated December 21, 2026; Microsoft Edge Add-ons 2.9.3, updated December 17, 2026. Made by Chanoch Kamelhar (`toolshed+wafolders@mail.grokbot.com`). Not affiliated with WhatsApp or Meta.
 
 ## What it does
 
