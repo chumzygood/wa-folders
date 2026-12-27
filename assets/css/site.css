@@ -195,3 +195,21 @@ main :where(p,li,figcaption,td,th)>a:not(.btn){padding-block:.2em}
 .task-examples{padding-left:1.4rem}.task-examples>li{padding:.35rem 0 1.2rem;border-bottom:1px solid var(--line)}
 .task-examples>li::marker{color:var(--pine);font-weight:700}
 .task-examples figure{max-width:38rem}.task-examples img{display:block}
+
+/* Dec 27, 2026 (UI Expert pro-rereview #W5): Pro checkout buttons at 16px. */
+.pricing-page #go,.pricing-page [data-go]{font-size:1rem}
+.pricing-page .pro-repeat-cta{margin:1.4rem 0}
+/* Dec 27, 2026 (UI Expert pro-rereview #W1): on phones, the /pro/ and /pt-br/pro/ Free vs Pro comparison (.pro-compare only) stacks each row as a card so the Pro column is visible without sideways scrolling. Other .table-scroll tables are unchanged. */
+@media (max-width:600px){
+.tbl:has(> .table-scroll.pro-compare){overflow-x:visible}
+.table-scroll.pro-compare{overflow-x:visible}
+.table-scroll.pro-compare table{min-width:0;width:100%}
+.table-scroll.pro-compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.table-scroll.pro-compare tbody,.table-scroll.pro-compare tr,.table-scroll.pro-compare td{display:block;width:100%;box-sizing:border-box}
+.table-scroll.pro-compare tbody tr{width:auto;margin:.75rem;border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden}
+.table-scroll.pro-compare tbody tr:nth-child(even){background:#f7f9f6}
+.table-scroll.pro-compare td{border-bottom:0;padding:.3rem .9rem}
+.table-scroll.pro-compare td:first-child{font-weight:700;color:var(--deep);padding-top:.7rem}
+.table-scroll.pro-compare td:last-child{padding-bottom:.75rem}
+.table-scroll.pro-compare td[data-label]::before{content:attr(data-label) ": ";font-weight:650;color:var(--muted)}
+}
