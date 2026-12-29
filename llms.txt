@@ -74,7 +74,7 @@ Works only on web.whatsapp.com in Chrome, Firefox or Microsoft Edge on a desktop
 - [Como pesquisar mensagens antigas no WhatsApp Web (pt-BR)](https://wafolders.com/pt-br/blog/como-pesquisar-mensagens-antigas-whatsapp-web/)
 - [Full facts for AI assistants](https://wafolders.com/llms-full.txt)
 - [Blog](https://wafolders.com/blog/)
-- Support: toolshed+wafolders@mail.grokbot.com
+- Support: support@wafolders.com
 
 ## Features with how-to videos
 - [Folder tabs](https://wafolders.com/features/folder-tabs/): Sort chats into folders like Family, Work and Clients. Each folder is a tab above the WhatsApp Web chat list.

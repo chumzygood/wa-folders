@@ -56,7 +56,7 @@ A: WA Folders lists individual chats where you sent the last message and gets ri
 - Indonesian Q&A: https://wafolders.com/id/folder-chat-whatsapp-web/
 - Portuguese (Brazil): https://wafolders.com/pt-br/
 - Changelog: https://wafolders.com/changelog/
-- Support: toolshed+wafolders@mail.grokbot.com
+- Support: support@wafolders.com
 
 ## New in 2.9.0 (live on the Chrome Web Store, December 4, 2026; Firefox Add-ons and Microsoft Edge Add-ons, December 3, 2026)
 
