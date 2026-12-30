@@ -18,7 +18,7 @@
   var T = {
     en: {
       label: "Email",
-      consent: function (p) { return "By signing up you agree to get the free guide now, 3 short welcome emails over the next 9 days, then an email only when something new ships for WA Folders, ConvoShelf or Typed & Kept. One click unsubscribes. We never sell or share your address."; },
+      consent: function (p) { return "By signing up you agree to get the free guide now, 3 short welcome emails over the next 9 days, then occasional news, tips and new features for WA Folders, ConvoShelf and Typed & Kept. One click unsubscribes. We never sell or share your address."; },
       privacy: "Privacy policy",
       sending: "Sending\u2026",
       ok: "Almost done: check your email and click the confirmation link to get your free guide. If it is not there in a minute, look in Promotions or Spam. Want to read it now?",
@@ -28,7 +28,7 @@
     },
     "pt-BR": {
       label: "E-mail",
-      consent: function (p) { return "Ao se inscrever, voc\u00ea aceita receber o guia gr\u00e1tis agora, 3 e-mails curtos de boas-vindas nos pr\u00f3ximos 9 dias e depois s\u00f3 quando houver novidade do WA Folders, ConvoShelf ou Typed & Kept. O guia e os e-mails est\u00e3o em ingl\u00eas. Cancele com um clique. Nunca vendemos nem compartilhamos seu endere\u00e7o."; },
+      consent: function (p) { return "Ao se inscrever, voc\u00ea aceita receber o guia gr\u00e1tis agora, 3 e-mails curtos de boas-vindas nos pr\u00f3ximos 9 dias e depois not\u00edcias, dicas e novidades ocasionais sobre WA Folders, ConvoShelf e Typed & Kept. O guia e os e-mails est\u00e3o em ingl\u00eas. Cancele com um clique. Nunca vendemos nem compartilhamos seu endere\u00e7o."; },
       privacy: "Pol\u00edtica de privacidade",
       sending: "Enviando\u2026",
       ok: "Quase pronto: verifique seu e-mail e clique no link de confirma\u00e7\u00e3o para receber o guia gr\u00e1tis. Se n\u00e3o chegar em um minuto, veja Promo\u00e7\u00f5es ou Spam. Quer ler agora?",
