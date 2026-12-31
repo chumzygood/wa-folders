@@ -213,3 +213,36 @@ main :where(p,li,figcaption,td,th)>a:not(.btn){padding-block:.2em}
 .table-scroll.pro-compare td:last-child{padding-bottom:.75rem}
 .table-scroll.pro-compare td[data-label]::before{content:attr(data-label) ": ";font-weight:650;color:var(--muted)}
 }
+
+/* Dec 31, 2026 (UI Expert homepage review #4, #6, #8): other-store links under the hero button at 16px / 44px; install buttons at 16px; open mobile menu edge. */
+.home .mast .also-stores{font-size:1rem;line-height:1.4;margin:.5rem 0 0}
+.home .mast .also-stores a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 .25rem;margin:0 4px}
+.home .bar>.action,.home .mast .action,.home .mast .btn,.home .install-callout .btn{font-size:1rem}
+.home .whats-new-link{margin:1rem 0}
+@media(max-width:740px){
+ .home .bar>.action{font-size:1rem}
+ .home .mobile-menu[open] nav{border-bottom:1px solid #D6DED9;box-shadow:0 8px 16px rgba(20,45,41,.12)}
+ .home .mobile-menu[open] summary{background:#edf4ef;border-radius:8px;box-shadow:inset 0 0 0 2px var(--pine,#176b50)}
+}
+/* Dec 31, 2026 (UI Expert homepage review #5): the Free vs Pro table moved to /changelog/ stacks as cards under 600px so the Pro column is visible on phones. */
+@media (max-width:600px){
+.tbl:has(> .table-scroll.home-compare){overflow-x:visible}
+.table-scroll.home-compare{overflow-x:visible}
+.table-scroll.home-compare table{min-width:0;width:100%}
+.table-scroll.home-compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.table-scroll.home-compare tbody,.table-scroll.home-compare tr,.table-scroll.home-compare td{display:block;width:100%;box-sizing:border-box}
+.table-scroll.home-compare tbody tr{width:auto;margin:.75rem;border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden}
+.table-scroll.home-compare tbody tr:nth-child(even){background:#f7f9f6}
+.table-scroll.home-compare td{border-bottom:0;padding:.3rem .9rem;font-size:1rem}
+.table-scroll.home-compare td:first-child{font-weight:700;color:var(--deep);padding-top:.7rem}
+.table-scroll.home-compare td:last-child{padding-bottom:.75rem}
+.table-scroll.home-compare td[data-label]::before{content:attr(data-label) ": ";font-weight:650;color:var(--muted)}
+}
+/* Dec 31, 2026 (UI Expert homepage review #2): tighter hero spacing on desktop so the hero install button ends above 520px at 1280x800. */
+@media(min-width:901px){
+ .home .mast,.home .mast:has(.install-callout){padding-top:1.75rem}
+ .home .mast h1{font-size:3.5rem;margin:.6rem 0 .8rem}
+ .home .mast .lead{margin-bottom:.6rem}
+ .home .install-callout{margin:.4rem 0;padding:.4rem 1rem}
+ .home .mast .actions{margin-top:.9rem}
+}
