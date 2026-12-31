@@ -66,7 +66,7 @@ document.querySelectorAll('.player').forEach(player => {
     }
     const name = link.textContent.trim();
     video.setAttribute('aria-label', name);
-    player.querySelector('figcaption').textContent = name + (feature || base.includes('promo') ? ' · WA Folders 2.4.1' : ' · Animated walkthrough');
+    player.querySelector('figcaption').textContent = name + (feature || base.includes('promo') ? ' · Recorded on WA Folders 2.4.1' : ' · Animated walkthrough');
     video.play().catch(() => { /* Native controls remain available. */ });
   }));
 });
