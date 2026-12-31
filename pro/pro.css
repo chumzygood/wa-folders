@@ -1,0 +1,34 @@
+/* English Pro page only. Shared type, navigation and responsive tables use site.css. */
+.pro-page .price {font-size:1.5rem;font-weight:700;color:var(--pine)}
+.pro-page .price small {font-size:1rem;font-weight:500}
+.pro-page .folder-example {margin:0;padding:clamp(1.2rem,4vw,3.8rem);border-radius:1.5rem;background:#e1f1e7}
+.pro-page .folder-sheet {max-width:26rem;margin:auto;padding:clamp(1rem,3vw,2rem);border-radius:1rem;background:white;box-shadow:0 16px 35px #103e301a}
+.pro-page .folder-title,.pro-page .file-row,.pro-page .file-filter {display:flex;align-items:center;gap:1rem}
+.pro-page .folder-title {font-size:1.4rem;font-weight:700;letter-spacing:-.03em;margin-bottom:1rem}
+.pro-page .file-filter {border:1px solid #acc9ba;border-radius:.55rem;padding:.45rem .8rem;margin:.65rem 0;color:var(--pine)}
+.pro-page .file-row {padding:.8rem 0;font-size:.94rem;line-height:1.45;color:var(--muted)}
+.pro-page .file-row + .file-row {border-top:1px solid var(--line)}
+.pro-page .file-row b {color:var(--ink)}
+.pro-page .file-row span {background:#fff1e9;color:#943f25;font-size:.75rem;font-weight:700;padding:.75rem .45rem;border-radius:.4rem}
+.pro-page figcaption {text-align:center;margin:1.4rem 0 0}
+.pro-page .purchase-info,.pro-page .updates {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6%;row-gap:1rem}
+.pro-page .purchase-info {padding:2rem 0;border-block:1px solid var(--line)}
+.pro-page .updates {margin:2rem 0}
+.pro-page .updates article {border-top:2px solid #94bca6;padding-top:1.25rem}
+.pro-page .updates h3 {margin:0}
+.pro-page .ed-note h2 {font-size:1.4rem;margin-top:0}
+.pro-page .ed-note p,.pro-page .block>.fine {max-width:88ch}
+.pro-page .pro-repeat-cta {margin:1.5rem 0}
+.pro-page .trust,.pro-page .steps {padding-left:1.3rem}
+.pro-page li+li {margin-top:.7rem}
+.pro-page h2[id^="new-"] {font-size:1.65rem;margin-top:2rem}
+@media(min-width:761px){
+ .pro-page .pro-compare table {table-layout:fixed}
+ .pro-page .pro-compare th:first-child {width:28%}
+ .pro-page .pro-compare td:first-child {font-weight:600}
+}
+@media(max-width:760px){
+ .pro-page .purchase-info,.pro-page .updates {grid-template-columns:1fr}
+ .pro-page .folder-example {padding:1rem}
+ .pro-page .btn {max-width:100%}
+}
