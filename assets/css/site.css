@@ -246,3 +246,5 @@ main :where(p,li,figcaption,td,th)>a:not(.btn){padding-block:.2em}
  .home .install-callout{margin:.4rem 0;padding:.4rem 1rem}
  .home .mast .actions{margin-top:.9rem}
 }
+/* Dec 31, 2026 (UI Expert re-verify R2): no gap before the final period after the hero store links. */
+.home .mast .also-stores a:last-of-type{padding-right:0;margin-right:0}
