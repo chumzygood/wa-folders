@@ -25,9 +25,25 @@
 <link href="/assets/css/site.css?v=20261130" rel="stylesheet"/></head>
 <body class="inner"><a class="skip-link" href="#main">Skip to content</a><header class="sitebar"><div class="bar"><a class="wordmark" href="/"><img alt="" height="32" src="/assets/icon-128.png" width="32"/>WA Folders</a><nav aria-label="Main" class="bar-links"><a href="/features/">Features</a><a href="/compare/">Compare</a><a href="/guides/">Guides</a><a href="/blog/">Blog</a><a href="/pro/">Pro</a><a href="/#faq">FAQ</a></nav><a class="action" data-goatcounter-click="install" data-t="reinstall" href="https://chromewebstore.google.com/detail/wa-folders/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=uninstall-page" rel="noopener">Add to Chrome</a><details class="mobile-menu"><summary aria-label="Menu"><span aria-hidden="true" class="menu-icon"></span></summary><nav aria-label="Menu"><a href="/features/">Features</a><a href="/compare/">Compare</a><a href="/guides/">Guides</a><a href="/blog/">Blog</a><a href="/pro/">Pro</a><a href="/#faq">FAQ</a></nav></details></div></header>
 <main id="main">
+<div class="card" id="oneclick-card">
+<h1 data-t="title">Sorry to see you go</h1>
+<p data-t="oneIntro">One tap tells us why. No typing needed.</p>
+<ul class="reasons" id="oneclick"></ul>
+<p hidden="" id="oneclick-thanks" role="status" data-t="oneThanks">Thank you. Your answer was recorded.</p>
+<div hidden="" id="unused-help">
+<h2 data-t="helpTitle">Want to try it again?</h2>
+<p data-t="helpIntro">WA Folders works on a computer, in WhatsApp Web. It does not work in the phone app.</p>
+<ol>
+<li data-t="help1">Reinstall WA Folders, then open web.whatsapp.com on the same computer.</li>
+<li data-t="help2">If WhatsApp shows a QR code, scan it with WhatsApp on your phone (Settings, then Linked devices).</li>
+<li data-t="help3">In the WA Folders panel on the right, choose Family, Work or Clients, or type a folder name and press Add.</li>
+<li data-t="help4">Open a chat, then press Add chat to put it in the folder.</li>
+</ol>
+</div>
+</div>
 <div class="card">
 <form id="f" novalidate="">
-<h1 data-t="title">Sorry to see you go</h1>
+<h2 data-t="detailTitle">Optional: tell us more</h2>
 <p data-t="sub">You can close this page without answering. To send anonymous feedback, tell us how long you used WA Folders and what went wrong.</p>
 <label class="lbl" data-t="durationLabel" for="duration">How long did you have WA Folders installed? (required)</label>
 <select aria-describedby="feedback-error" id="duration" required="">
@@ -102,6 +118,21 @@ var BUCKETS = {
 var REASONS = ["broke", "setup", "notneeded", "feature", "privacy", "other"];
 var I18N = {
   en: {
+    oneIntro: "One tap tells us why. No typing needed.",
+    oneThanks: "Thank you. Your answer was recorded.",
+    detailTitle: "Optional: tell us more",
+    oc_qr: "I couldn't link WhatsApp Web (QR code) or never opened it",
+    oc_find: "I couldn't find the folders or didn't know what to do",
+    oc_busy: "Too many buttons and options on screen",
+    oc_broke: "It didn't work, or it broke WhatsApp Web's layout",
+    oc_notneeded: "I didn't need it",
+    oc_other: "Something else",
+    helpTitle: "Want to try it again?",
+    helpIntro: "WA Folders works on a computer, in WhatsApp Web. It does not work in the phone app.",
+    help1: "Reinstall WA Folders, then open web.whatsapp.com on the same computer.",
+    help2: "If WhatsApp shows a QR code, scan it with WhatsApp on your phone (Settings, then Linked devices).",
+    help3: "In the WA Folders panel on the right, choose Family, Work or Clients, or type a folder name and press Add.",
+    help4: "Open a chat, then press Add chat to put it in the folder.",
     title: "Sorry to see you go", sub: "You can close this page without answering. To send anonymous feedback, tell us how long you used WA Folders and what went wrong.",
     q: "Choose a reason to send your feedback.",
     broke: "It didn't work, or it broke WhatsApp Web's layout", setup: "Too hard to set up or understand", notneeded: "I didn't need it — WhatsApp's own lists are enough",
@@ -124,6 +155,21 @@ var I18N = {
     sendFailed: "Your feedback could not be sent. Please try again."
   },
   "pt-BR": {
+    oneIntro: "Um toque nos diz o motivo. Não precisa digitar.",
+    oneThanks: "Obrigado. Sua resposta foi registrada.",
+    detailTitle: "Opcional: conte mais",
+    oc_qr: "Não consegui conectar o WhatsApp Web (QR code) ou nem abri",
+    oc_find: "Não encontrei as pastas ou não sabia o que fazer",
+    oc_busy: "Botões e opções demais na tela",
+    oc_broke: "Não funcionou ou bagunçou o layout do WhatsApp Web",
+    oc_notneeded: "Não precisei",
+    oc_other: "Outro motivo",
+    helpTitle: "Quer tentar de novo?",
+    helpIntro: "O WA Folders funciona no computador, no WhatsApp Web. Não funciona no aplicativo do celular.",
+    help1: "Reinstale o WA Folders e abra web.whatsapp.com no mesmo computador.",
+    help2: "Se o WhatsApp mostrar um QR code, escaneie com o WhatsApp do celular (Configurações, depois Aparelhos conectados).",
+    help3: "No painel do WA Folders à direita, escolha Família, Trabalho ou Clientes, ou digite um nome de pasta e toque em Adicionar.",
+    help4: "Abra uma conversa e toque em Adicionar conversa para colocá-la na pasta.",
     title: "Que pena que você saiu", sub: "Você pode fechar esta página sem responder. Para enviar uma opinião anônima, diga por quanto tempo usou o WA Folders e o que deu errado.",
     q: "Escolha um motivo para enviar sua opinião.",
     broke: "Não funcionou ou bagunçou o layout do WhatsApp Web", setup: "Difícil de configurar ou de entender", notneeded: "Não precisei — as listas do próprio WhatsApp bastam",
@@ -146,6 +192,21 @@ var I18N = {
     sendFailed: "Não foi possível enviar sua opinião. Tente novamente."
   },
   es: {
+    oneIntro: "Un toque nos dice el motivo. No hace falta escribir.",
+    oneThanks: "Gracias. Tu respuesta quedó registrada.",
+    detailTitle: "Opcional: cuéntanos más",
+    oc_qr: "No pude vincular WhatsApp Web (código QR) o nunca lo abrí",
+    oc_find: "No encontré las carpetas o no sabía qué hacer",
+    oc_busy: "Demasiados botones y opciones en pantalla",
+    oc_broke: "No funcionó o rompió el diseño de WhatsApp Web",
+    oc_notneeded: "No lo necesitaba",
+    oc_other: "Otra razón",
+    helpTitle: "¿Quieres probarlo otra vez?",
+    helpIntro: "WA Folders funciona en una computadora, en WhatsApp Web. No funciona en la aplicación del teléfono.",
+    help1: "Vuelve a instalar WA Folders y abre web.whatsapp.com en la misma computadora.",
+    help2: "Si WhatsApp muestra un código QR, escanéalo con WhatsApp en tu teléfono (Configuración, luego Dispositivos vinculados).",
+    help3: "En el panel de WA Folders a la derecha, elige Familia, Trabajo o Clientes, o escribe un nombre de carpeta y pulsa Añadir.",
+    help4: "Abre un chat y pulsa Añadir chat para ponerlo en la carpeta.",
     title: "Lamentamos que te vayas", sub: "Puedes cerrar esta página sin responder. Para enviar comentarios anónimos, indica cuánto tiempo usaste WA Folders y qué falló.",
     q: "Elige un motivo para enviar tus comentarios.",
     broke: "No funcionó o rompió el diseño de WhatsApp Web", setup: "Difícil de configurar o de entender", notneeded: "No lo necesitaba: las listas de WhatsApp me bastan",
@@ -168,6 +229,21 @@ var I18N = {
     sendFailed: "No se pudieron enviar tus comentarios. Inténtalo de nuevo."
   },
   id: {
+    oneIntro: "Satu ketukan memberi tahu kami alasannya. Tidak perlu mengetik.",
+    oneThanks: "Terima kasih. Jawaban Anda telah dicatat.",
+    detailTitle: "Opsional: ceritakan lebih lanjut",
+    oc_qr: "Saya tidak bisa menautkan WhatsApp Web (kode QR) atau tidak pernah membukanya",
+    oc_find: "Saya tidak menemukan folder atau tidak tahu harus melakukan apa",
+    oc_busy: "Terlalu banyak tombol dan pilihan di layar",
+    oc_broke: "Tidak berfungsi atau merusak tampilan WhatsApp Web",
+    oc_notneeded: "Saya tidak membutuhkannya",
+    oc_other: "Alasan lain",
+    helpTitle: "Mau mencoba lagi?",
+    helpIntro: "WA Folders berfungsi di komputer, di WhatsApp Web. Tidak berfungsi di aplikasi ponsel.",
+    help1: "Instal ulang WA Folders, lalu buka web.whatsapp.com di komputer yang sama.",
+    help2: "Jika WhatsApp menampilkan kode QR, pindai dengan WhatsApp di ponsel Anda (Setelan, lalu Perangkat tertaut).",
+    help3: "Di panel WA Folders sebelah kanan, pilih Keluarga, Kerja atau Klien, atau ketik nama folder lalu tekan Tambah.",
+    help4: "Buka chat, lalu tekan Tambah chat untuk memasukkannya ke folder.",
     title: "Sayang sekali Anda pergi", sub: "Anda boleh menutup halaman ini tanpa menjawab. Untuk mengirim masukan anonim, beri tahu berapa lama Anda memakai WA Folders dan apa yang bermasalah.",
     q: "Pilih alasan untuk mengirim masukan Anda.",
     broke: "Tidak berfungsi, atau merusak tampilan WhatsApp Web", setup: "Terlalu sulit diatur atau dipahami", notneeded: "Tidak butuh — daftar bawaan WhatsApp sudah cukup",
@@ -190,6 +266,21 @@ var I18N = {
     sendFailed: "Masukan Anda tidak dapat dikirim. Silakan coba lagi."
   },
   hi: {
+    oneIntro: "एक टैप से हमें कारण पता चल जाता है। टाइप करने की ज़रूरत नहीं।",
+    oneThanks: "धन्यवाद। आपका जवाब दर्ज हो गया।",
+    detailTitle: "वैकल्पिक: हमें और बताएं",
+    oc_qr: "मैं WhatsApp Web (QR कोड) लिंक नहीं कर पाया या उसे खोला ही नहीं",
+    oc_find: "मुझे फ़ोल्डर नहीं मिले या समझ नहीं आया कि क्या करना है",
+    oc_busy: "स्क्रीन पर बहुत सारे बटन और विकल्प थे",
+    oc_broke: "काम नहीं किया या WhatsApp Web का लेआउट बिगाड़ दिया",
+    oc_notneeded: "मुझे इसकी ज़रूरत नहीं थी",
+    oc_other: "कुछ और",
+    helpTitle: "फिर से आज़माना चाहेंगे?",
+    helpIntro: "WA Folders कंप्यूटर पर, WhatsApp Web में काम करता है। यह फ़ोन ऐप में काम नहीं करता।",
+    help1: "WA Folders फिर से इंस्टॉल करें, फिर उसी कंप्यूटर पर web.whatsapp.com खोलें।",
+    help2: "अगर WhatsApp QR कोड दिखाए, तो उसे अपने फ़ोन के WhatsApp से स्कैन करें (सेटिंग्स, फिर लिंक किए गए डिवाइस)।",
+    help3: "दाईं ओर WA Folders पैनल में परिवार, काम या ग्राहक चुनें, या फ़ोल्डर का नाम लिखकर जोड़ें दबाएं।",
+    help4: "कोई चैट खोलें, फिर उसे फ़ोल्डर में डालने के लिए चैट जोड़ें दबाएं।",
     title: "आपका जाना अच्छा नहीं लगा", sub: "आप बिना जवाब दिए यह पेज बंद कर सकते हैं। गुमनाम प्रतिक्रिया भेजने के लिए बताएं कि आपने WA Folders कितने समय इस्तेमाल किया और क्या गड़बड़ हुई।",
     q: "अपनी प्रतिक्रिया भेजने के लिए एक कारण चुनें।",
     broke: "यह काम नहीं किया, या WhatsApp Web का लेआउट बिगड़ गया", setup: "सेट अप करना या समझना मुश्किल था", notneeded: "ज़रूरत नहीं थी — WhatsApp की अपनी लिस्ट काफ़ी हैं",
@@ -212,6 +303,21 @@ var I18N = {
     sendFailed: "आपकी प्रतिक्रिया नहीं भेजी जा सकी। फिर कोशिश करें।"
   },
   ar: {
+    oneIntro: "نقرة واحدة تخبرنا بالسبب. لا حاجة للكتابة.",
+    oneThanks: "شكرًا لك. تم تسجيل إجابتك.",
+    detailTitle: "اختياري: أخبرنا بالمزيد",
+    oc_qr: "لم أستطع ربط WhatsApp Web (رمز QR) أو لم أفتحه أصلًا",
+    oc_find: "لم أجد المجلدات أو لم أعرف ماذا أفعل",
+    oc_busy: "أزرار وخيارات كثيرة جدًا على الشاشة",
+    oc_broke: "لم يعمل أو أفسد تخطيط WhatsApp Web",
+    oc_notneeded: "لم أكن بحاجة إليه",
+    oc_other: "سبب آخر",
+    helpTitle: "هل تريد تجربته مرة أخرى؟",
+    helpIntro: "يعمل WA Folders على الكمبيوتر، في WhatsApp Web. لا يعمل في تطبيق الهاتف.",
+    help1: "أعد تثبيت WA Folders، ثم افتح web.whatsapp.com على الكمبيوتر نفسه.",
+    help2: "إذا عرض WhatsApp رمز QR، فامسحه ضوئيًا بتطبيق WhatsApp على هاتفك (الإعدادات، ثم الأجهزة المرتبطة).",
+    help3: "في لوحة WA Folders على اليمين، اختر العائلة أو العمل أو العملاء، أو اكتب اسم مجلد واضغط إضافة.",
+    help4: "افتح محادثة، ثم اضغط إضافة محادثة لوضعها في المجلد.",
     title: "يؤسفنا رحيلك", sub: "يمكنك إغلاق هذه الصفحة دون إجابة. لإرسال ملاحظات مجهولة الهوية، أخبرنا بمدة استخدام WA Folders وما المشكلة التي واجهتها.",
     q: "اختر سببًا لإرسال ملاحظاتك.",
     broke: "لم يعمل، أو أفسد تخطيط WhatsApp Web", setup: "صعب الإعداد أو الفهم", notneeded: "لم أحتج إليه — قوائم WhatsApp نفسها تكفي",
@@ -318,6 +424,41 @@ var I18N = {
         Array.prototype.forEach.call(document.querySelectorAll(".reasons button"), function (b) { b.disabled = false; });
       });
   }
+
+  /* Dec 31 2026: one-tap reason, recorded as a GoatCounter event only (no Google Form post).
+   * Event name: uninstall-tap-<reason>-used-<0|1|u>-v-<version>. Nothing typed, no ids. */
+  var ONE = ["qr", "find", "busy", "broke", "notneeded", "other"];
+  var usedCode = ["0", "1"].indexOf(params.get("used")) >= 0 ? params.get("used") : "u";
+  var oneList = document.getElementById("oneclick");
+  var oneDone = false;
+  function countTap(reason) {
+    var path = "uninstall-tap-" + reason + "-used-" + usedCode + "-v-" + (version || "unknown");
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: path, title: path, event: true });
+      }
+    } catch (e) {}
+  }
+  ONE.forEach(function (r) {
+    var li = document.createElement("li");
+    var b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("data-tap", r);
+    b.textContent = tr("oc_" + r);
+    b.addEventListener("click", function () {
+      if (oneDone) return;
+      oneDone = true;
+      countTap(r);
+      Array.prototype.forEach.call(oneList.querySelectorAll("button"), function (x) { x.disabled = true; });
+      b.setAttribute("aria-pressed", "true");
+      document.getElementById("oneclick-thanks").hidden = false;
+      if (usedCode !== "1") document.getElementById("unused-help").hidden = false;
+    });
+    li.appendChild(b);
+    oneList.appendChild(li);
+  });
+  /* Copies that never filed a chat or wrote a note (used=0) see the first steps straight away. */
+  if (usedCode === "0") document.getElementById("unused-help").hidden = false;
 
   var opts = document.getElementById("opts");
   REASONS.forEach(function (r) {
