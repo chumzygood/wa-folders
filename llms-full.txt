@@ -24,7 +24,7 @@ Site: https://wafolders.com/
 Data stays in your browser's local storage on your computer. No account, no analytics, no ads, no WA Folders server. Optional Pro sync uses your browser's own sync (Chrome Sync, Microsoft Edge sync or Firefox Sync).
 
 ## Pricing
-Free plan, no time limit: 10 folders, the first 50 results for each search, 10 exports a day, 2 reminders, 3 quick replies, 1 auto-file rule, 3 AI answers a day, 5 deal-board chats, 1 saved search, 5 voice-to-text jobs a day, 20 translations a day, 1 watch word, 1 board, 5 active follow-ups and 1 briefing a day, 5 pins, all five folder filters, quiet with no return time, 20 Keep-board items, 1 imported phone chat export and the first 3 items of What did I miss.
+Free plan, no time limit: 10 folders, the first 50 results for each search, 10 exports a day, 2 reminders, 3 quick replies, 1 auto-file rule, 3 AI answers a day, 5 deal-board chats, 1 saved search, 5 voice-to-text jobs a day, 20 translations a day, 1 watch word, 1 board, 5 active follow-ups and 1 briefing a day, 5 pins, the Unread and Needs reply filters, quiet with no return time, 20 Keep-board items, 1 imported phone chat export and the first 3 items of What did I miss.
 Pro: $4.99 one-time payment, no subscription, no free trial.
 
 ## Languages of the extension
@@ -103,7 +103,7 @@ Patch release. Faster startup and panel updates, with fixes for history recovery
 ## New in 2.5.0
 
 - Pinned chats: Free includes 5 pins; Pro has no pin limit.
-- Folder filters: unread, mentions, unsaved numbers, replies you owe, groups. All five are free.
+- Folder filters: Unread and Needs reply. Both are free.
 - Snooze a chat: hides it from WA Folders views and pins; WhatsApp's own list still shows it. Pro can set a return time. A visible mention or a direct reply can bring it back early.
 - Reply nudges (Pro): write a reply now and set a reminder to insert it later. You press Send.
 - Keep board: keep messages locally, add tags, mark done, export CSV or Markdown. Free includes 20 items; Pro has no item limit.
